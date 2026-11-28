@@ -15,9 +15,8 @@
 </div>
 
 <p align="center">
-  <a href="https://00xcyd.github.io/projects/"><code>projects</code></a> ·
-  <a href="https://00xcyd.github.io/blog/"><code>transmissions</code></a> ·
-  <a href="https://00xcyd.github.io/freelance/"><code>services</code></a>
+  <a href="https://00xcyd.github.io/blog/"><code>blog</code></a> ·
+  <a href="https://00xcyd.github.io/freelance/"><code>freelance</code></a>
 </p>
 
 <br>
@@ -135,7 +134,7 @@ The 3.5.0 magnet rebuild: metadata is fetched and verified before anything touch
 
 <br>
 
-## // in the lab
+## // homelab
 
 Practice work that runs on a real machine, not in a slide deck. Every lab carries its own
 README — goal, run steps, teardown, and an exercise log of what was actually executed,
@@ -156,7 +155,7 @@ instead of assumed.
 
 <br>
 
-## // transmissions
+## // blog
 
 The full feed lives at **[00xcyd.github.io/blog](https://00xcyd.github.io/blog/)**.
 
