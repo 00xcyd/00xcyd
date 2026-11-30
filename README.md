@@ -43,10 +43,10 @@
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/00xcyd/00xcyd/main/assets/github-stats.svg?v=2fffe9abc5?v=d70cd61018?v=d5a132c16f?v=a2193c224b?v=ecf72f0cec?v=d0dbfcc48b?v=d0dbfcc48b" width="48%" alt="GitHub Stats" />
-  <img src="https://raw.githubusercontent.com/00xcyd/00xcyd/main/assets/streak.svg?v=6467cd3bbe?v=afc82cedeb?v=b664bb4bcd?v=b664bb4bcd?v=b664bb4bcd?v=d5222eaeae?v=eea55539ad?v=bb4e4b4031?v=d819e14d4b?v=d819e14d4b" width="48%" alt="Streak" />
+  <img src="https://raw.githubusercontent.com/00xcyd/00xcyd/main/assets/streak.svg?v=e6efc54dd6?v=afc82cedeb?v=b664bb4bcd?v=b664bb4bcd?v=b664bb4bcd?v=d5222eaeae?v=eea55539ad?v=bb4e4b4031?v=d819e14d4b?v=d819e14d4b" width="48%" alt="Streak" />
 </p>
 <p align="center">
-  <img src="https://raw.githubusercontent.com/00xcyd/00xcyd/main/assets/contributions.svg?v=f0bea3dadb?v=ddb7f56f7e?v=f8a07b6d5d?v=f8a07b6d5d?v=f8a07b6d5d?v=c323a2f7a3?v=ba92dbc85e?v=a66025adc8?v=d057ce5151?v=e587e0cde0?v=d5d1bfeb60?v=d5d1bfeb60" width="96%" alt="Contribution activity" />
+  <img src="https://raw.githubusercontent.com/00xcyd/00xcyd/main/assets/contributions.svg?v=dc3ceec940?v=f0bea3dadb?v=ddb7f56f7e?v=f8a07b6d5d?v=f8a07b6d5d?v=f8a07b6d5d?v=c323a2f7a3?v=ba92dbc85e?v=a66025adc8?v=d057ce5151?v=e587e0cde0?v=d5d1bfeb60?v=d5d1bfeb60" width="96%" alt="Contribution activity" />
 </p>
 <p align="center">
   <img src="https://raw.githubusercontent.com/00xcyd/00xcyd/main/assets/top-languages.svg?v=6b74a828ff?v=b678087d2d?v=b678087d2d?v=b678087d2d?v=c814af19b6?v=b14c05bdf1?v=b1d6dc4909?v=b1d6dc4909?v=b1d6dc4909?v=b1d6dc4909?v=b1d6dc4909?v=b1d6dc4909?v=b1d6dc4909" width="48%" alt="Top Languages" />
@@ -172,7 +172,7 @@ The full feed lives at **[00xcyd.github.io/blog](https://00xcyd.github.io/blog/)
 
 <!-- activity:start -->
 - [merged pull request #3 in 00xcyd/00xcyd](https://github.com/00xcyd/00xcyd) · `2026-11-28`
-- [pushed to 00xcyd/00xcyd](https://github.com/00xcyd/00xcyd/commits) · `2026-11-28`
+- [pushed to 00xcyd/00xcyd](https://github.com/00xcyd/00xcyd/commits) · `2026-11-27`
 - [pushed to 00xcyd/makefun-news-image-01](https://github.com/00xcyd/makefun-news-image-01/commits) · `2026-11-26`
 - [pushed to 00xcyd/makefun-oneliners](https://github.com/00xcyd/makefun-oneliners/commits) · `2026-11-26`
 <!-- activity:end -->
