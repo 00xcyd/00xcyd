@@ -42,15 +42,15 @@
 <br>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/00xcyd/00xcyd/main/assets/github-stats.svg?v=d70cd61018?v=d5a132c16f?v=a2193c224b?v=ecf72f0cec?v=d0dbfcc48b?v=d0dbfcc48b" width="48%" alt="GitHub Stats" />
-  <img src="https://raw.githubusercontent.com/00xcyd/00xcyd/main/assets/streak.svg?v=afc82cedeb?v=b664bb4bcd?v=b664bb4bcd?v=b664bb4bcd?v=d5222eaeae?v=eea55539ad?v=bb4e4b4031?v=d819e14d4b?v=d819e14d4b" width="48%" alt="Streak" />
+  <img src="https://raw.githubusercontent.com/00xcyd/00xcyd/main/assets/github-stats.svg?v=2fffe9abc5?v=d70cd61018?v=d5a132c16f?v=a2193c224b?v=ecf72f0cec?v=d0dbfcc48b?v=d0dbfcc48b" width="48%" alt="GitHub Stats" />
+  <img src="https://raw.githubusercontent.com/00xcyd/00xcyd/main/assets/streak.svg?v=6467cd3bbe?v=afc82cedeb?v=b664bb4bcd?v=b664bb4bcd?v=b664bb4bcd?v=d5222eaeae?v=eea55539ad?v=bb4e4b4031?v=d819e14d4b?v=d819e14d4b" width="48%" alt="Streak" />
 </p>
 <p align="center">
-  <img src="https://raw.githubusercontent.com/00xcyd/00xcyd/main/assets/contributions.svg?v=ddb7f56f7e?v=f8a07b6d5d?v=f8a07b6d5d?v=f8a07b6d5d?v=c323a2f7a3?v=ba92dbc85e?v=a66025adc8?v=d057ce5151?v=e587e0cde0?v=d5d1bfeb60?v=d5d1bfeb60" width="96%" alt="Contribution activity" />
+  <img src="https://raw.githubusercontent.com/00xcyd/00xcyd/main/assets/contributions.svg?v=f0bea3dadb?v=ddb7f56f7e?v=f8a07b6d5d?v=f8a07b6d5d?v=f8a07b6d5d?v=c323a2f7a3?v=ba92dbc85e?v=a66025adc8?v=d057ce5151?v=e587e0cde0?v=d5d1bfeb60?v=d5d1bfeb60" width="96%" alt="Contribution activity" />
 </p>
 <p align="center">
   <img src="https://raw.githubusercontent.com/00xcyd/00xcyd/main/assets/top-languages.svg?v=6b74a828ff?v=b678087d2d?v=b678087d2d?v=b678087d2d?v=c814af19b6?v=b14c05bdf1?v=b1d6dc4909?v=b1d6dc4909?v=b1d6dc4909?v=b1d6dc4909?v=b1d6dc4909?v=b1d6dc4909?v=b1d6dc4909" width="48%" alt="Top Languages" />
-  <img src="https://raw.githubusercontent.com/00xcyd/00xcyd/main/assets/repos.svg?v=d941361cb3?v=ec9af79903?v=ec9af79903?v=ec9af79903?v=ec9af79903?v=ec9af79903?v=ec9af79903?v=ec9af79903?v=ec9af79903?v=ec9af79903" width="48%" alt="Top repositories" />
+  <img src="https://raw.githubusercontent.com/00xcyd/00xcyd/main/assets/repos.svg?v=179523eb9d?v=d941361cb3?v=ec9af79903?v=ec9af79903?v=ec9af79903?v=ec9af79903?v=ec9af79903?v=ec9af79903?v=ec9af79903?v=ec9af79903?v=ec9af79903" width="48%" alt="Top repositories" />
 </p>
 
 <br>
@@ -60,7 +60,7 @@
 <!-- now:start -->
 **getmocha.world** (private repo) — remote job matching that ranks postings before the crowd, then writes your application documents from your own answers: screening questionnaires, CV reads with an honest percentage, cover letters + application emails. Built fail-soft by contract — every AI path has a deterministic fallback, so the product never breaks when the model dies. Kept honest by countables: a real-server jest suite (105 tests across 18 suites), a 62-check HTTP acceptance battery against the live engine, and a browser probe that walks the auth + apply flow on every verify.
 
-**AgentLens** (in progress) — a harness that scores coding models on first-attempt accuracy instead of final state: fixed tasks in isolated workspaces, a snapshot at every "done" claim, hidden shell checks the agent never sees, and rule-based findings (false done, skipped verification, silenced checks) that point at transcript event numbers instead of opinions. Phase 1 has real local runs through the streamed driver: qwen2.5:7b-instruct and qwen2.5:3b each ran the demo task on 3 independent seeds — 6/6 first-try, 0/6 false dones — and `compare` refuses to rank a model on fewer than 3 distinct seeds. Phase 2 now infers done claims from unmarked sessions behind a calibration gate: on the durable 15-run corpus it scores 1.000 event precision and 10/10 first-claim agreement, up from 0.769 before the negative guards, and inferred checkpoints stay observational and unscored. A hosted Claude run is the next step. [how it measures](https://00xcyd.github.io/blog/agentlens-first-try-accuracy/) · [calibrating a done claim](https://00xcyd.github.io/blog/agentlens-calibrating-a-done-claim/)
+**AgentLens** (in progress) — a harness that scores coding models on first-attempt accuracy instead of final state: fixed tasks in isolated workspaces, a snapshot at every "done" claim, hidden shell checks the agent never sees, and rule-based findings (false done, skipped verification, silenced checks) that point at transcript event numbers instead of opinions. Phase 1 has real local runs through the streamed driver: qwen2.5:7b-instruct and qwen2.5:3b each ran the demo task on 3 independent seeds — 6/6 first-try, 0/6 false dones — and `compare` refuses to rank a model on fewer than 3 distinct seeds. A second phase, inferring done claims from unmarked sessions, is in behind a calibration gate. A hosted Claude run is the next step. [how it measures](https://00xcyd.github.io/blog/agentlens-first-try-accuracy/)
 
 **[cportscan](https://github.com/00xcyd/cportscan)** (rebuild in progress) — the C port scanner is being rebuilt in Rust on the `rust-rebuild` branch, opened Nov 23.
 <!-- now:end -->
