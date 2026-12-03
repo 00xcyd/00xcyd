@@ -125,6 +125,7 @@ async function fetchProjects(facts) {
   const ignore = new Set([...EXCLUDE, ...(settings.ignore || [])])
   const curated = (settings.include || []).filter(item => item?.name && item?.url)
   const curatedNames = new Set(curated.map(item => item.name))
+  const stackOverrides = settings.stack || {}
   const rank = new Map(pinned.map((name, index) => [name, index]))
 
   const row = ({ name, url, description, stack, stars }) => {
@@ -143,7 +144,7 @@ async function fetchProjects(facts) {
         name: repo.name,
         url: repo.html_url,
         description: repo.description,
-        stack: repo.language,
+        stack: stackOverrides[repo.name] || repo.language,
         stars: repo.stargazers_count > 0 ? `★ ${repo.stargazers_count}` : '',
       }),
     )
@@ -164,7 +165,7 @@ async function fetchProjects(facts) {
         name: repo.name,
         url: repo.html_url,
         description: repo.description,
-        stack: repo.language,
+        stack: stackOverrides[repo.name] || repo.language,
         stars: repo.stargazers_count > 0 ? `★ ${repo.stargazers_count}` : '',
       }),
     )

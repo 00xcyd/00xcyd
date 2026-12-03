@@ -62,7 +62,7 @@
 
 **AgentLens** (in progress) — a harness that scores coding models on first-attempt accuracy instead of final state: fixed tasks in isolated workspaces, a snapshot at every "done" claim, hidden shell checks the agent never sees, and rule-based findings (false done, skipped verification, silenced checks) that point at transcript event numbers instead of opinions. Phase 1 has real local runs through the streamed driver: qwen2.5:7b-instruct and qwen2.5:3b each ran the demo task on 3 independent seeds — 6/6 first-try, 0/6 false dones — and `compare` refuses to rank a model on fewer than 3 distinct seeds. Phase 2 now infers done claims from unmarked sessions behind a calibration gate: on the durable 15-run corpus it scores 1.000 event precision and 10/10 first-claim agreement, up from 0.769 before the negative guards, and inferred checkpoints stay observational and unscored. A hosted Claude run is the next step. [how it measures](https://00xcyd.github.io/blog/agentlens-first-try-accuracy/) · [calibrating a done claim](https://00xcyd.github.io/blog/agentlens-calibrating-a-done-claim/)
 
-**[cportscan](https://github.com/00xcyd/cportscan)** (rebuild in progress) — the C port scanner is being rebuilt in Rust on the `rust-rebuild` branch, opened Nov 23.
+**[cportscan](https://github.com/00xcyd/cportscan)** (Rust rebuild complete) — the C port scanner now has a Rust rebuild on main: a concurrent CLI plus an Axum/SQLx web service with the same SQLite schema and UI. On loopback, 65,535 ports at a 100 ms timeout: C 1.66 s, Rust 1.15 s at 500 workers, and both found the same 20 open ports.
 <!-- now:end -->
 
 ## // security research
@@ -113,7 +113,7 @@ I document the work, including the negatives:
 | **[footorrent](https://github.com/00xcyd/footorrent)** | A BitTorrent client in one ~3 MB Rust binary: full CLI, local web UI, prebuilt for macOS, Linux and Windows. Write-up: 00xcyd.github.io/blog/footorrent-3-5-0-magnets-that-work/ | `Rust` | ★ 2 |
 | **[txn-agent](https://github.com/00xcyd/txn-agent)** | Safety-first transaction layer for purchasing agents: deterministic policy gate, human approvals, idempotent checkout | `Python` | ★ 2 |
 | **[dns-watch](https://github.com/00xcyd/dns-watch)** | dnswatch — a small, dependency-free DNS drift watcher (cron + plain-text log). Free forever. | `Shell` |  |
-| **[cportscan](https://github.com/00xcyd/cportscan)** | A minimal TCP port scanner written in C — raw sockets, connect timeouts, clean CLI. Learning project. | `HTML` |  |
+| **[cportscan](https://github.com/00xcyd/cportscan)** | A concurrent TCP port scanner in Rust: CLI + Axum/SQLx web UI, with the original C scanner kept for comparison. | `Rust` |  |
 | **[maroscollection](https://www.maroscollection.com)** | Fully-featured online fashion store: user, catalog, inventory, order, payment, analytics and notification services, shipped at maroscollection.com. | `TypeScript` |  |
 | **[upworldwide](https://www.upworldwideltd.com)** | Corporate site for UP Worldwide Ltd, rebuilt in Next.js with a token-based design system, service pages, case studies, FAQ and contact flow. | `Next.js` |  |
 

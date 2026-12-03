@@ -2,6 +2,7 @@
   "reviewed": "2026-12-03",
   "projects": {
     "ignore": ["makefun-news-image-01", "makefun-oneliners"],
+    "stack": { "cportscan": "Rust" },
     "include": [
       {
         "name": "maroscollection",
@@ -112,9 +113,8 @@
     {
       "title": "cportscan",
       "repo": "00xcyd/cportscan",
-      "branch": "rust-rebuild",
-      "status": "rebuild in progress",
-      "text": "the C port scanner is being rebuilt in Rust on the `rust-rebuild` branch, opened Nov 23."
+      "status": "Rust rebuild complete",
+      "text": "the C port scanner now has a Rust rebuild on main: a concurrent CLI plus an Axum/SQLx web service with the same SQLite schema and UI. On loopback, 65,535 ports at a 100 ms timeout: C 1.66 s, Rust 1.15 s at 500 workers, and both found the same 20 open ports."
     }
   ],
   "stack": {
