@@ -74,6 +74,12 @@ I document the work, including the negatives:
 - **Basecamp / HEY recon** — the public marketing surface ships no CSP nonce at all; the testable class lives in the authenticated app. [program landscape](https://00xcyd.github.io/blog/bounty-program-landscape/)
 - **Available for scoped security review** — fixed-scope JS/CSP/auth reviews with evidence-backed reports. [services](https://00xcyd.github.io/freelance/)
 
+## // cloud security
+
+**[journal-starter](https://github.com/00xcyd/journal-starter)** — Learn to Cloud Phase 6 capstone: FastAPI journal on EKS with GitHub OIDC, ECR, External Secrets + IRSA, private RDS, HTTPS/HSTS, CloudTrail alarms, VPC flow logs, and advanced CodeQL. A temporary CloudFront/WAF lab blocked SQLi/XSS with 403; the AWS environment was torn down after verification. [README](https://github.com/00xcyd/journal-starter#readme) · [retrospective](https://github.com/00xcyd/journal-starter/blob/main/docs/security-capstone.md)
+
+**[crosspost](https://github.com/00xcyd/crosspost)** — local, queue-based cross-poster for Bluesky, LinkedIn, X, and Reddit: Markdown posts, launchd scheduling, independent delivery state, no database or cloud service holding tokens. Built so I could publish the capstone without handing another SaaS my OAuth tokens.
+
 ## // upstream work
 
 <!-- upstream:start -->
