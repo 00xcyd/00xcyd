@@ -42,15 +42,15 @@
 <br>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/00xcyd/00xcyd/main/assets/github-stats.svg?v=f6a558b75f" width="48%" alt="GitHub Stats" />
-  <img src="https://raw.githubusercontent.com/00xcyd/00xcyd/main/assets/streak.svg?v=50430ae944" width="48%" alt="Streak" />
+  <img src="https://raw.githubusercontent.com/00xcyd/00xcyd/main/assets/github-stats.svg?v=c273f0cb84" width="48%" alt="GitHub Stats" />
+  <img src="https://raw.githubusercontent.com/00xcyd/00xcyd/main/assets/streak.svg?v=51e47ad05e" width="48%" alt="Streak" />
 </p>
 <p align="center">
-  <img src="https://raw.githubusercontent.com/00xcyd/00xcyd/main/assets/contributions.svg?v=3a02f786ef" width="96%" alt="Contribution activity" />
+  <img src="https://raw.githubusercontent.com/00xcyd/00xcyd/main/assets/contributions.svg?v=d9e9d8b63d" width="96%" alt="Contribution activity" />
 </p>
 <p align="center">
   <img src="https://raw.githubusercontent.com/00xcyd/00xcyd/main/assets/top-languages.svg?v=58e5d6ac45" width="48%" alt="Top Languages" />
-  <img src="https://raw.githubusercontent.com/00xcyd/00xcyd/main/assets/repos.svg?v=d0e2e4c8a2" width="48%" alt="Top repositories" />
+  <img src="https://raw.githubusercontent.com/00xcyd/00xcyd/main/assets/repos.svg?v=e2e0268d00" width="48%" alt="Top repositories" />
 </p>
 
 <br>
@@ -171,7 +171,7 @@ The full feed lives at **[00xcyd.github.io/blog](https://00xcyd.github.io/blog/)
 ## // recent
 
 <!-- activity:start -->
-- [merged pull request #11 in 00xcyd/journal-starter](https://github.com/00xcyd/journal-starter) · `2026-12-03`
+- [merged pull request #12 in 00xcyd/journal-starter](https://github.com/00xcyd/journal-starter) · `2026-12-03`
 - [commented on #13806 in kubernetes-sigs/kubespray](https://github.com/kubernetes-sigs/kubespray/pull/13806#issuecomment-7375450030) · `2026-12-03`
 - [commented on #821 in BaaRai/ARTEX](https://github.com/BaaRai/ARTEX/pull/821#issuecomment-7366075041) · `2026-12-03`
 - [pushed to 00xcyd/journal-starter](https://github.com/00xcyd/journal-starter/commits) · `2026-12-03`
