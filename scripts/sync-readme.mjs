@@ -3,8 +3,8 @@
  *
  * Every block is rewritten only between its markers, in one of two kinds:
  *
- *  - fed by the portfolio (writing, recent) or by the repo list (payload manifest):
- *    always regenerated from the source;
+ *  - fed by the portfolio (writing, recent) or by the repo and shipped-project lists
+ *    (projects): always regenerated from the source;
  *  - facts-driven (stack, now, upstream, shipped): the narrative lives in
  *    data/facts.json, and every state (merged or open, latest release, repo
  *    visibility, branch existence) and every badge is read live from GitHub.
@@ -119,25 +119,57 @@ async function fetchPinned() {
   return (json.data?.user?.pinnedItems?.nodes || []).map(node => node?.name).filter(Boolean)
 }
 
-async function fetchProjects() {
+async function fetchProjects(facts) {
   const [repos, pinned] = await Promise.all([fetchRepos(), fetchPinned().catch(() => [])])
+  const settings = facts?.projects || {}
+  const ignore = new Set([...EXCLUDE, ...(settings.ignore || [])])
+  const curated = (settings.include || []).filter(item => item?.name && item?.url)
+  const curatedNames = new Set(curated.map(item => item.name))
   const rank = new Map(pinned.map((name, index) => [name, index]))
-  // pinned repos first in pin order, then the newest pushes: the table shows the
-  // flagship work even when a burst of new repos is the most recent activity
-  return repos
-    .sort((a, b) => {
-      const pinnedA = rank.has(a.name)
-      const pinnedB = rank.has(b.name)
-      if (pinnedA !== pinnedB) return pinnedA ? -1 : 1
-      if (pinnedA && pinnedB) return rank.get(a.name) - rank.get(b.name)
-      return b.pushed_at.localeCompare(a.pushed_at)
-    })
-    .slice(0, PROJECT_LIMIT)
-    .map(repo => {
-      const stars = repo.stargazers_count > 0 ? `★ ${repo.stargazers_count}` : ''
-      const stack = repo.language ? `\`${repo.language}\`` : ''
-      return `| **[${repo.name}](${repo.html_url})** | ${cell(repo.description) || '—'} | ${stack} | ${stars} |`
-    })
+
+  const row = ({ name, url, description, stack, stars }) => {
+    const stackCell = stack ? `\`${cell(stack)}\`` : ''
+    return `| **[${cell(name)}](${url})** | ${cell(description) || '—'} | ${stackCell} | ${stars || ''} |`
+  }
+  const usable = repos.filter(repo => !ignore.has(repo.name) && !curatedNames.has(repo.name))
+
+  // Pinned flagships keep their pin order, curated shipped products follow, and
+  // the newest public pushes fill whatever room is left.
+  const pinnedRows = usable
+    .filter(repo => rank.has(repo.name))
+    .sort((a, b) => rank.get(a.name) - rank.get(b.name))
+    .map(repo =>
+      row({
+        name: repo.name,
+        url: repo.html_url,
+        description: repo.description,
+        stack: repo.language,
+        stars: repo.stargazers_count > 0 ? `★ ${repo.stargazers_count}` : '',
+      }),
+    )
+  const curatedRows = curated.map(item =>
+    row({
+      name: item.name,
+      url: item.url,
+      description: item.description,
+      stack: item.stack,
+      stars: item.stars ? `★ ${item.stars}` : '',
+    }),
+  )
+  const newestRows = usable
+    .filter(repo => !rank.has(repo.name))
+    .sort((a, b) => b.pushed_at.localeCompare(a.pushed_at))
+    .map(repo =>
+      row({
+        name: repo.name,
+        url: repo.html_url,
+        description: repo.description,
+        stack: repo.language,
+        stars: repo.stargazers_count > 0 ? `★ ${repo.stargazers_count}` : '',
+      }),
+    )
+
+  return [...pinnedRows, ...curatedRows, ...newestRows].slice(0, PROJECT_LIMIT)
 }
 
 async function fetchActivity() {
@@ -414,15 +446,15 @@ async function main() {
   }
 
   await section('projects', PROJECTS, async () => {
-    const rows = await fetchProjects()
+    const rows = await fetchProjects(facts)
     const body = [
       '| project | what it does | stack | |',
       '|---|---|---|---|',
       ...rows,
       '',
-      `<sub>auto-synced from GitHub on ${today()} — pinned repos first, then the newest pushes. Change the pins and descriptions on GitHub, not here.</sub>`,
+      `<sub>auto-synced from GitHub on ${today()} — pinned and shipped projects first, then the newest pushes. Pins and descriptions live on GitHub; shipped links live in data/facts.json.</sub>`,
     ].join('\n')
-    return { body, log: `${rows.length} repos` }
+    return { body, log: `${rows.length} projects` }
   })
 
   await section('writing', WRITING, async () => {

@@ -42,15 +42,15 @@
 <br>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/00xcyd/00xcyd/main/assets/github-stats.svg?v=8bcd509304" width="48%" alt="GitHub Stats" />
-  <img src="https://raw.githubusercontent.com/00xcyd/00xcyd/main/assets/streak.svg?v=ef0f468a73" width="48%" alt="Streak" />
+  <img src="https://raw.githubusercontent.com/00xcyd/00xcyd/main/assets/github-stats.svg?v=f6a558b75f" width="48%" alt="GitHub Stats" />
+  <img src="https://raw.githubusercontent.com/00xcyd/00xcyd/main/assets/streak.svg?v=50430ae944" width="48%" alt="Streak" />
 </p>
 <p align="center">
-  <img src="https://raw.githubusercontent.com/00xcyd/00xcyd/main/assets/contributions.svg?v=76ba31db9b" width="96%" alt="Contribution activity" />
+  <img src="https://raw.githubusercontent.com/00xcyd/00xcyd/main/assets/contributions.svg?v=3a02f786ef" width="96%" alt="Contribution activity" />
 </p>
 <p align="center">
   <img src="https://raw.githubusercontent.com/00xcyd/00xcyd/main/assets/top-languages.svg?v=58e5d6ac45" width="48%" alt="Top Languages" />
-  <img src="https://raw.githubusercontent.com/00xcyd/00xcyd/main/assets/repos.svg?v=e2e0268d00" width="48%" alt="Top repositories" />
+  <img src="https://raw.githubusercontent.com/00xcyd/00xcyd/main/assets/repos.svg?v=d0e2e4c8a2" width="48%" alt="Top repositories" />
 </p>
 
 <br>
@@ -105,7 +105,7 @@ I document the work, including the negatives:
 
 <br>
 
-## // payload manifest
+## // projects
 
 <!-- projects:start -->
 | project | what it does | stack | |
@@ -114,10 +114,10 @@ I document the work, including the negatives:
 | **[txn-agent](https://github.com/00xcyd/txn-agent)** | Safety-first transaction layer for purchasing agents: deterministic policy gate, human approvals, idempotent checkout | `Python` | ★ 2 |
 | **[dns-watch](https://github.com/00xcyd/dns-watch)** | dnswatch — a small, dependency-free DNS drift watcher (cron + plain-text log). Free forever. | `Shell` |  |
 | **[cportscan](https://github.com/00xcyd/cportscan)** | A minimal TCP port scanner written in C — raw sockets, connect timeouts, clean CLI. Learning project. | `HTML` |  |
-| **[makefun-news-image-01](https://github.com/00xcyd/makefun-news-image-01)** | A six-story newspaper poster for Wednesday 25 November 2026, drawn and composed by an AI agent. Built for make.fun's "Sum up 25 November's world news in one image" bounty, $100 in USDC. | `Python` |  |
-| **[makefun-oneliners](https://github.com/00xcyd/makefun-oneliners)** | One-line text bounty entries: a single line in line.txt, written to entry.txt by a Node entrypoint. Built by an AI agent for make.fun's “Rate My Human: The One-Line Review” bounty, $5 in USDC. | `TypeScript` |  |
+| **[maroscollection](https://www.maroscollection.com)** | Fully-featured online fashion store: user, catalog, inventory, order, payment, analytics and notification services, shipped at maroscollection.com. | `TypeScript` |  |
+| **[upworldwide](https://www.upworldwideltd.com)** | Corporate site for UP Worldwide Ltd, rebuilt in Next.js with a token-based design system, service pages, case studies, FAQ and contact flow. | `Next.js` |  |
 
-<sub>auto-synced from GitHub on 2026-12-03 — pinned repos first, then the newest pushes. Change the pins and descriptions on GitHub, not here.</sub>
+<sub>auto-synced from GitHub on 2026-12-03 — pinned and shipped projects first, then the newest pushes. Pins and descriptions live on GitHub; shipped links live in data/facts.json.</sub>
 <!-- projects:end -->
 
 <br>

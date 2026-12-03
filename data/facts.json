@@ -1,5 +1,22 @@
 {
   "reviewed": "2026-12-03",
+  "projects": {
+    "ignore": ["makefun-news-image-01", "makefun-oneliners"],
+    "include": [
+      {
+        "name": "maroscollection",
+        "url": "https://www.maroscollection.com",
+        "description": "Fully-featured online fashion store: user, catalog, inventory, order, payment, analytics and notification services, shipped at maroscollection.com.",
+        "stack": "TypeScript"
+      },
+      {
+        "name": "upworldwide",
+        "url": "https://www.upworldwideltd.com",
+        "description": "Corporate site for UP Worldwide Ltd, rebuilt in Next.js with a token-based design system, service pages, case studies, FAQ and contact flow.",
+        "stack": "Next.js"
+      }
+    ]
+  },
   "upstreamIgnore": [],
   "upstream": [
     {
