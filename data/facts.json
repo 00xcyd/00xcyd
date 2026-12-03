@@ -15,6 +15,18 @@
         "url": "https://upworldwideltd.vercel.app",
         "description": "Client build for UP Worldwide Ltd — Next.js corporate site with a token-based design system, service pages, case studies, FAQ and contact flow.",
         "stack": "Next.js"
+      },
+      {
+        "name": "journal-starter",
+        "url": "https://github.com/00xcyd/journal-starter",
+        "description": "Learn to Cloud Phase 6 capstone: FastAPI journal on EKS with GitHub OIDC, External Secrets/IRSA, private RDS, HSTS, CloudTrail alarms, flow logs and CodeQL.",
+        "stack": "Python"
+      },
+      {
+        "name": "crosspost",
+        "url": "https://github.com/00xcyd/crosspost",
+        "description": "Local queue-based cross-poster for Bluesky, LinkedIn, X and Reddit: Markdown queue, launchd scheduling, independent delivery state.",
+        "stack": "Node.js"
       }
     ]
   },
