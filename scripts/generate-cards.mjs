@@ -336,7 +336,7 @@ async function main() {
   try {
     const readme = await fs.readFile('README.md', 'utf8')
     const updated = readme.replace(
-      /assets\/(github-stats|top-languages|streak|contributions|repos)\.svg(\?v=[0-9-]+)?/g,
+      /assets\/(github-stats|top-languages|streak|contributions|repos)\.svg(?:\?v=[^"\s>]+)?/g,
       `assets/$1.svg?v=${stamp}`,
     )
     if (updated !== readme) await fs.writeFile('README.md', updated)

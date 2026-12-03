@@ -375,11 +375,13 @@ function replaceBlock(readme, [startMarker, endMarker], body) {
 
 /** Card images carry a hash of their content, so a changed card gets a fresh URL. */
 async function refreshCardStamps(readme) {
-  const names = [...new Set([...readme.matchAll(/assets\/[\w.-]+\.svg(?=\?v=)/g)].map(match => match[0]))]
+  const names = [...new Set([...readme.matchAll(/assets\/[\w.-]+\.svg/g)].map(match => match[0]))]
   let out = readme
   for (const name of names) {
     const hash = createHash('sha1').update(await fs.readFile(name)).digest('hex').slice(0, 10)
-    out = out.replace(new RegExp(`${name.replace(/\./g, '\\.')}\\?v=[\\w:.-]+`, 'g'), `${name}?v=${hash}`)
+    // Replace the whole query chain, not just the first token: older syncs left
+    // `?v=a?v=b` behind, and matching only one token kept growing the URL.
+    out = out.replace(new RegExp(`${name.replace(/\./g, '\\.')}(?:\\?v=[^"\\s>]+)?`, 'g'), `${name}?v=${hash}`)
   }
   return out
 }
