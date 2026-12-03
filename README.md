@@ -115,7 +115,7 @@ I document the work, including the negatives:
 | **[dns-watch](https://github.com/00xcyd/dns-watch)** | dnswatch — a small, dependency-free DNS drift watcher (cron + plain-text log). Free forever. | `Shell` |  |
 | **[cportscan](https://github.com/00xcyd/cportscan)** | A concurrent TCP port scanner in Rust: CLI + Axum/SQLx web UI, with the original C scanner kept for comparison. | `Rust` |  |
 | **[maroscollection](https://www.maroscollection.com)** | Fully-featured online fashion store: user, catalog, inventory, order, payment, analytics and notification services, shipped at maroscollection.com. | `TypeScript` |  |
-| **[upworldwide](https://www.upworldwideltd.com)** | Corporate site for UP Worldwide Ltd, rebuilt in Next.js with a token-based design system, service pages, case studies, FAQ and contact flow. | `Next.js` |  |
+| **[upworldwide](https://upworldwideltd.vercel.app)** | Client build for UP Worldwide Ltd — Next.js corporate site with a token-based design system, service pages, case studies, FAQ and contact flow. | `Next.js` |  |
 
 <sub>auto-synced from GitHub on 2026-12-03 — pinned and shipped projects first, then the newest pushes. Pins and descriptions live on GitHub; shipped links live in data/facts.json.</sub>
 <!-- projects:end -->
