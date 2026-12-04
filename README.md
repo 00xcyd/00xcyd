@@ -97,8 +97,8 @@ I document the work, including the negatives:
 
 **also opened upstream** · found by search in the last 180 days
 
-- [BaaRai/ARTEX #821](https://github.com/BaaRai/ARTEX/pull/821) — sandbox: enforce task and global block rules on egress · open
 - [kubernetes-sigs/kubespray #13806](https://github.com/kubernetes-sigs/kubespray/pull/13806) — etcd: drop empty SAN entries from the cert config · open
+- [BaaRai/ARTEX #821](https://github.com/BaaRai/ARTEX/pull/821) — sandbox: enforce task and global block rules on egress · open
 - [BaaRai/ARTEX #799](https://github.com/BaaRai/ARTEX/issues/799) — [install] Rootless Podman: verify sandbox networking, cgroups and workspace ownership (follow-up to #742) · open
 - [BaaRai/ARTEX #798](https://github.com/BaaRai/ARTEX/pull/798) — sandbox: make the runner Docker socket configurable (rootless Podman, #742) · **merged**
 - [BaaRai/ARTEX #819](https://github.com/BaaRai/ARTEX/pull/819) — sandbox: regression test for target-supplied artifact classes · **merged**
@@ -179,10 +179,10 @@ The full feed lives at **[00xcyd.github.io/blog](https://00xcyd.github.io/blog/)
 ## // recent
 
 <!-- activity:start -->
+- [commented on #2757 in HKUDS/DeepTutor](https://github.com/HKUDS/DeepTutor/pull/2757#issuecomment-7398648395) · `2026-12-04`
+- [commented on #2757 in HKUDS/DeepTutor](https://github.com/HKUDS/DeepTutor/pull/2757#issuecomment-7398301138) · `2026-12-04`
 - [commented on #821 in BaaRai/ARTEX](https://github.com/BaaRai/ARTEX/pull/821#issuecomment-7396522153) · `2026-12-04`
 - [pushed to 00xcyd/crosspost](https://github.com/00xcyd/crosspost/commit/0ec0e15aef9c0fd7e5c63503457c6d6e20b83645) · `2026-12-03`
-- [merged pull request #19 in 00xcyd/journal-starter](https://github.com/00xcyd/journal-starter) · `2026-12-03`
-- [pushed to 00xcyd/cportscan](https://github.com/00xcyd/cportscan/commit/df52df1f7f369edfebe56678ff11a01ef9bdbe72) · `2026-12-03`
 <!-- activity:end -->
 
 <br>
