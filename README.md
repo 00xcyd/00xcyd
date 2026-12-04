@@ -50,7 +50,7 @@
 </p>
 <p align="center">
   <img src="https://raw.githubusercontent.com/00xcyd/00xcyd/main/assets/top-languages.svg?v=2632997e23" width="48%" alt="Top Languages" />
-  <img src="https://raw.githubusercontent.com/00xcyd/00xcyd/main/assets/repos.svg?v=4926228aea" width="48%" alt="Top repositories" />
+  <img src="https://raw.githubusercontent.com/00xcyd/00xcyd/main/assets/repos.svg?v=b9bfe0935b" width="48%" alt="Top repositories" />
 </p>
 
 <br>
@@ -191,8 +191,8 @@ The full feed lives at **[00xcyd.github.io/blog](https://00xcyd.github.io/blog/)
 ## // recent
 
 <!-- activity:start -->
+- [pushed to 00xcyd/sentinel](https://github.com/00xcyd/sentinel/commits) · `2026-12-04`
 - [pushed to 00xcyd/phishlens](https://github.com/00xcyd/phishlens/commit/4e1301127bc128f3d5a3e40d81612b64b813394f) · `2026-12-04`
-- [pushed to 00xcyd/sentinel](https://github.com/00xcyd/sentinel/commit/399e7939a3cf3b927c2a8139c76e5040fc6a2939) · `2026-12-04`
 - [pushed to 00xcyd/journal2](https://github.com/00xcyd/journal2/commit/3948d3e9f3f39c8214476687ca3d93301e560d84) · `2026-12-04`
 - [pushed to 00xcyd/posturelens](https://github.com/00xcyd/posturelens/commit/101314a0380fe8bc6b045c673ba5d864fe59550a) · `2026-12-04`
 <!-- activity:end -->
