@@ -1,20 +1,32 @@
 {
-  "reviewed": "2026-12-03",
+  "reviewed": "2026-12-04",
   "projects": {
     "ignore": ["makefun-news-image-01", "makefun-oneliners"],
     "stack": { "cportscan": "Rust" },
     "include": [
       {
-        "name": "maroscollection",
-        "url": "https://www.maroscollection.com",
-        "description": "Fully-featured online fashion store: user, catalog, inventory, order, payment, analytics and notification services, shipped at maroscollection.com.",
-        "stack": "TypeScript"
+        "name": "posturelens",
+        "url": "https://github.com/00xcyd/posturelens",
+        "description": "Read-only AWS posture dashboard: STS assume-role + ExternalId, S3/security-group/IAM/CloudTrail checks, Terraform, live validation and a demo walkthrough.",
+        "stack": "Python"
       },
       {
-        "name": "upworldwide",
-        "url": "https://upworldwideltd.vercel.app",
-        "description": "Client build for UP Worldwide Ltd — Next.js corporate site with a token-based design system, service pages, case studies, FAQ and contact flow.",
-        "stack": "Next.js"
+        "name": "journal2",
+        "url": "https://github.com/00xcyd/journal2",
+        "description": "Secure multi-user journal: sessions, per-entry ownership checks, IDOR regression tests, audit log and a server-rendered UI.",
+        "stack": "Python"
+      },
+      {
+        "name": "sentinel",
+        "url": "https://github.com/00xcyd/sentinel",
+        "description": "Incident-response case manager: timeline, four-phase runbook, SHA-256 evidence registry, postmortem, RBAC and audit.",
+        "stack": "Python"
+      },
+      {
+        "name": "phishlens",
+        "url": "https://github.com/00xcyd/phishlens",
+        "description": "Email-header triage: claimed SPF/DKIM/DMARC, lookalike and punycode domains, defanged URLs and a no-fetch design.",
+        "stack": "Python"
       },
       {
         "name": "journal-starter",

@@ -26,7 +26,7 @@
 <!-- stack:start -->
 <p><strong>languages</strong></p>
 
-<p><img alt="Rust" src="https://img.shields.io/badge/-Rust-000000?style=flat-square&logo=rust&logoColor=white" /> <img alt="JavaScript" src="https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" /> <img alt="Python" src="https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white" /> <img alt="TypeScript" src="https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" /> <img alt="Shell" src="https://img.shields.io/badge/-Shell-4EAA25?style=flat-square&logo=gnubash&logoColor=white" /> <img alt="Ruby" src="https://img.shields.io/badge/-Ruby-CC342D?style=flat-square&logo=ruby&logoColor=white" /> <img alt="Go" src="https://img.shields.io/badge/-Go-00ADD8?style=flat-square&logo=go&logoColor=white" /> <img alt="C" src="https://img.shields.io/badge/-C-555555?style=flat-square&logo=c&logoColor=white" /></p>
+<p><img alt="Python" src="https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white" /> <img alt="Rust" src="https://img.shields.io/badge/-Rust-000000?style=flat-square&logo=rust&logoColor=white" /> <img alt="JavaScript" src="https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" /> <img alt="TypeScript" src="https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" /> <img alt="Shell" src="https://img.shields.io/badge/-Shell-4EAA25?style=flat-square&logo=gnubash&logoColor=white" /> <img alt="Ruby" src="https://img.shields.io/badge/-Ruby-CC342D?style=flat-square&logo=ruby&logoColor=white" /> <img alt="Go" src="https://img.shields.io/badge/-Go-00ADD8?style=flat-square&logo=go&logoColor=white" /> <img alt="C" src="https://img.shields.io/badge/-C-555555?style=flat-square&logo=c&logoColor=white" /></p>
 
 <p><strong>frameworks &amp; runtime</strong></p>
 
@@ -34,7 +34,7 @@
 
 <p><strong>infrastructure &amp; data</strong></p>
 
-<p><img alt="Stripe" src="https://img.shields.io/badge/-Stripe-635BFF?style=flat-square&logo=stripe&logoColor=white" /> <img alt="Homebrew" src="https://img.shields.io/badge/-Homebrew-FBB040?style=flat-square&logo=homebrew&logoColor=black" /> <img alt="PostgreSQL" src="https://img.shields.io/badge/-PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" /> <img alt="Hasura" src="https://img.shields.io/badge/-Hasura-1571DA?style=flat-square&logo=hasura&logoColor=white" /> <img alt="Docker" src="https://img.shields.io/badge/-Docker-2496ED?style=flat-square&logo=docker&logoColor=white" /> <img alt="Kubernetes" src="https://img.shields.io/badge/-Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white" /> <img alt="Terraform" src="https://img.shields.io/badge/-Terraform-7B42BC?style=flat-square&logo=terraform&logoColor=white" /> <img alt="AWS" src="https://img.shields.io/badge/-AWS-FF9900?style=flat-square&logo=amazonwebservices&logoColor=white" /> <img alt="Vagrant" src="https://img.shields.io/badge/-Vagrant-1563FF?style=flat-square&logo=vagrant&logoColor=white" /> <img alt="RF / LAN / WAN" src="https://img.shields.io/badge/-RF%20%2F%20LAN%20%2F%20WAN-1589F6?style=flat-square&logo=enable&logoColor=white" /></p>
+<p><img alt="Terraform" src="https://img.shields.io/badge/-Terraform-7B42BC?style=flat-square&logo=terraform&logoColor=white" /> <img alt="Stripe" src="https://img.shields.io/badge/-Stripe-635BFF?style=flat-square&logo=stripe&logoColor=white" /> <img alt="Homebrew" src="https://img.shields.io/badge/-Homebrew-FBB040?style=flat-square&logo=homebrew&logoColor=black" /> <img alt="PostgreSQL" src="https://img.shields.io/badge/-PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" /> <img alt="Hasura" src="https://img.shields.io/badge/-Hasura-1571DA?style=flat-square&logo=hasura&logoColor=white" /> <img alt="Docker" src="https://img.shields.io/badge/-Docker-2496ED?style=flat-square&logo=docker&logoColor=white" /> <img alt="Kubernetes" src="https://img.shields.io/badge/-Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white" /> <img alt="AWS" src="https://img.shields.io/badge/-AWS-FF9900?style=flat-square&logo=amazonwebservices&logoColor=white" /> <img alt="Vagrant" src="https://img.shields.io/badge/-Vagrant-1563FF?style=flat-square&logo=vagrant&logoColor=white" /> <img alt="RF / LAN / WAN" src="https://img.shields.io/badge/-RF%20%2F%20LAN%20%2F%20WAN-1589F6?style=flat-square&logo=enable&logoColor=white" /></p>
 <!-- stack:end -->
 
 </div>
@@ -80,6 +80,16 @@ I document the work, including the negatives:
 
 **[crosspost](https://github.com/00xcyd/crosspost)** — local, queue-based cross-poster for Bluesky, LinkedIn, X, and Reddit: Markdown posts, launchd scheduling, independent delivery state, no database or cloud service holding tokens. Built so I could publish the capstone without handing another SaaS my OAuth tokens.
 
+## // security engineering
+
+**[PostureLens](https://github.com/00xcyd/posturelens)** — read-only AWS posture dashboard: STS assume-role with an ExternalId, S3/open-security-group/IAM/CloudTrail checks, a synthetic demo scanner, Terraform, and a 29-second [walkthrough](https://github.com/00xcyd/posturelens/blob/main/docs/demo.mp4). Live validation moved the account from 4 findings to 2 after revoking an orphaned public SSH rule and enabling multi-region CloudTrail.
+
+**[Journal 2.0](https://github.com/00xcyd/journal2)** — secure multi-user journal: sessions, per-entry ownership checks, IDOR regression tests, audit log, and a server-rendered UI. The test suite proves user B gets 404 on both read and delete of user A's entry.
+
+**[Sentinel](https://github.com/00xcyd/sentinel)** — incident-response case manager: timeline, four-phase runbook, SHA-256 evidence registry, postmortem, RBAC, and audit. The viewer role is read-only; evidence bytes are hashed and discarded.
+
+**[PhishLens](https://github.com/00xcyd/phishlens)** — email-header triage: claimed SPF/DKIM/DMARC results, From/Reply-To mismatch, lookalike and punycode domains, defanged URLs, and a deliberately SSRF-safe no-fetch design.
+
 ## // upstream work
 
 <!-- upstream:start -->
@@ -90,7 +100,7 @@ I document the work, including the negatives:
 | **[BaaRai/ARTEX #441](https://github.com/BaaRai/ARTEX/pull/441)** | `record_fact` accepted evidence that never appeared in the intent's recorded work, so a line a target planted could be labelled `tool_output` and still satisfy `prove_goal` ([#124](https://github.com/BaaRai/ARTEX/issues/124)) | **merged** — the server now ties every fact to a recorded activity or a captured exchange, relabels target-returned bytes as `target_response`, and refuses an untied fact at `prove_goal`; the documented limits are capture-off ties to recorded work, not authorship, and the agent's own output also counting as recorded activity |
 | **[BaaRai/ARTEX #469](https://github.com/BaaRai/ARTEX/pull/469)** | the `factProvenance` doc comment sat on the struct's closing brace, so it documented nothing | **merged** — the comment now sits on the field it describes |
 | **[NVIDIA/garak #2480](https://github.com/NVIDIA/garak/pull/2480)** | `nato()` mapped A-Z only and silently dropped every digit, so the probe scored text the target was never shown; 56 of 163 shipped payloads carry digits | **merged** — digits now map to the ICAO alphabet (Niner for 9), 186 pass |
-| **[HKUDS/DeepTutor #2757](https://github.com/HKUDS/DeepTutor/pull/2757)** | tool calls cut off by the output cap were still dispatched in the non-chat loops, and the explorer never captured `finish_reason` at all | open — one choke-point guard plus the missing capture, 22/22 CI green |
+| **[HKUDS/DeepTutor #2757](https://github.com/HKUDS/DeepTutor/pull/2757)** | tool calls cut off by the output cap were still dispatched in the non-chat loops, and the explorer never captured `finish_reason` at all | **merged** — one choke-point guard plus the missing capture, 22/22 CI green |
 | **[HKUDS/DeepTutor #2753](https://github.com/HKUDS/DeepTutor/issues/2753)** | the truncation guard covers the chat path only: the same cut-off tool calls reach five dispatch sites outside it | open — filed with a runtime repro: a scripted truncated round, the real dispatch code, and a real Obsidian vault that gets mutated while history records a fabricated success |
 | **[ppggff/vagrant-qemu #96](https://github.com/ppggff/vagrant-qemu/issues/96)** | provider reported `stopped` while the QEMU process was alive, once the tmp-dir pidfile vanished | reopened — the fix shipped in 0.8.0: runtime state moved into a project-local run dir, migrated and verified on both of my VMs; what removed the old directory is still unidentified |
 | **[waydroid/waydroid #2472](https://github.com/waydroid/waydroid/issues/2472)** | LXC `mount (rw, move)` denied by AppArmor blocks container start on kernel 7.x | open — awaiting maintainer input |
@@ -106,7 +116,7 @@ I document the work, including the negatives:
 - [NVIDIA/garak #2481](https://github.com/NVIDIA/garak/issues/2481) — Encoding probes lose punctuation: morse() and nato() drop it from the payload · open
 - [BaaRai/ARTEX #317](https://github.com/BaaRai/ARTEX/issues/317) — ingest_bbot: scope_distance is trusted from output.json, but the allow-list is the only scope gate · **closed**
 
-<sub>states read live from GitHub on 2026-12-04 · narrative last reviewed 2026-12-03.</sub>
+<sub>states read live from GitHub on 2026-12-04 · narrative last reviewed 2026-12-04.</sub>
 <!-- upstream:end -->
 
 <br>
@@ -120,8 +130,10 @@ I document the work, including the negatives:
 | **[txn-agent](https://github.com/00xcyd/txn-agent)** | Safety-first transaction layer for purchasing agents: deterministic policy gate, human approvals, idempotent checkout | `Python` | ★ 2 |
 | **[dns-watch](https://github.com/00xcyd/dns-watch)** | dnswatch — a small, dependency-free DNS drift watcher (cron + plain-text log). Free forever. | `Shell` |  |
 | **[cportscan](https://github.com/00xcyd/cportscan)** | A concurrent TCP port scanner in Rust: CLI + Axum/SQLx web UI, with the original C scanner kept for comparison. | `Rust` |  |
-| **[maroscollection](https://www.maroscollection.com)** | Fully-featured online fashion store: user, catalog, inventory, order, payment, analytics and notification services, shipped at maroscollection.com. | `TypeScript` |  |
-| **[upworldwide](https://upworldwideltd.vercel.app)** | Client build for UP Worldwide Ltd — Next.js corporate site with a token-based design system, service pages, case studies, FAQ and contact flow. | `Next.js` |  |
+| **[posturelens](https://github.com/00xcyd/posturelens)** | Read-only AWS posture dashboard: STS assume-role + ExternalId, S3/security-group/IAM/CloudTrail checks, Terraform, live validation and a demo walkthrough. | `Python` |  |
+| **[journal2](https://github.com/00xcyd/journal2)** | Secure multi-user journal: sessions, per-entry ownership checks, IDOR regression tests, audit log and a server-rendered UI. | `Python` |  |
+| **[sentinel](https://github.com/00xcyd/sentinel)** | Incident-response case manager: timeline, four-phase runbook, SHA-256 evidence registry, postmortem, RBAC and audit. | `Python` |  |
+| **[phishlens](https://github.com/00xcyd/phishlens)** | Email-header triage: claimed SPF/DKIM/DMARC, lookalike and punycode domains, defanged URLs and a no-fetch design. | `Python` |  |
 | **[journal-starter](https://github.com/00xcyd/journal-starter)** | Learn to Cloud Phase 6 capstone: FastAPI journal on EKS with GitHub OIDC, External Secrets/IRSA, private RDS, HSTS, CloudTrail alarms, flow logs and CodeQL. | `Python` |  |
 | **[crosspost](https://github.com/00xcyd/crosspost)** | Local queue-based cross-poster for Bluesky, LinkedIn, X and Reddit: Markdown queue, launchd scheduling, independent delivery state. | `Node.js` |  |
 
