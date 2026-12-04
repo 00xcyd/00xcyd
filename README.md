@@ -26,7 +26,7 @@
 <!-- stack:start -->
 <p><strong>languages</strong></p>
 
-<p><img alt="Python" src="https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white" /> <img alt="Rust" src="https://img.shields.io/badge/-Rust-000000?style=flat-square&logo=rust&logoColor=white" /> <img alt="JavaScript" src="https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" /> <img alt="TypeScript" src="https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" /> <img alt="Shell" src="https://img.shields.io/badge/-Shell-4EAA25?style=flat-square&logo=gnubash&logoColor=white" /> <img alt="Ruby" src="https://img.shields.io/badge/-Ruby-CC342D?style=flat-square&logo=ruby&logoColor=white" /> <img alt="Go" src="https://img.shields.io/badge/-Go-00ADD8?style=flat-square&logo=go&logoColor=white" /> <img alt="C" src="https://img.shields.io/badge/-C-555555?style=flat-square&logo=c&logoColor=white" /></p>
+<p><img alt="Python" src="https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white" /> <img alt="Rust" src="https://img.shields.io/badge/-Rust-000000?style=flat-square&logo=rust&logoColor=white" /> <img alt="JavaScript" src="https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" /> <img alt="TypeScript" src="https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" /> <img alt="Svelte" src="https://img.shields.io/badge/-Svelte-555555?style=flat-square" /> <img alt="Shell" src="https://img.shields.io/badge/-Shell-4EAA25?style=flat-square&logo=gnubash&logoColor=white" /> <img alt="Ruby" src="https://img.shields.io/badge/-Ruby-CC342D?style=flat-square&logo=ruby&logoColor=white" /> <img alt="Go" src="https://img.shields.io/badge/-Go-00ADD8?style=flat-square&logo=go&logoColor=white" /> <img alt="C" src="https://img.shields.io/badge/-C-555555?style=flat-square&logo=c&logoColor=white" /></p>
 
 <p><strong>frameworks &amp; runtime</strong></p>
 
@@ -42,15 +42,15 @@
 <br>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/00xcyd/00xcyd/main/assets/github-stats.svg?v=0cb56487d6" width="48%" alt="GitHub Stats" />
-  <img src="https://raw.githubusercontent.com/00xcyd/00xcyd/main/assets/streak.svg?v=472df80daa" width="48%" alt="Streak" />
+  <img src="https://raw.githubusercontent.com/00xcyd/00xcyd/main/assets/github-stats.svg?v=1342a029e8" width="48%" alt="GitHub Stats" />
+  <img src="https://raw.githubusercontent.com/00xcyd/00xcyd/main/assets/streak.svg?v=e51c5bdde0" width="48%" alt="Streak" />
 </p>
 <p align="center">
-  <img src="https://raw.githubusercontent.com/00xcyd/00xcyd/main/assets/contributions.svg?v=94cda440a1" width="96%" alt="Contribution activity" />
+  <img src="https://raw.githubusercontent.com/00xcyd/00xcyd/main/assets/contributions.svg?v=31809555a3" width="96%" alt="Contribution activity" />
 </p>
 <p align="center">
-  <img src="https://raw.githubusercontent.com/00xcyd/00xcyd/main/assets/top-languages.svg?v=cd5ffd04b9" width="48%" alt="Top Languages" />
-  <img src="https://raw.githubusercontent.com/00xcyd/00xcyd/main/assets/repos.svg?v=b9bfe0935b" width="48%" alt="Top repositories" />
+  <img src="https://raw.githubusercontent.com/00xcyd/00xcyd/main/assets/top-languages.svg?v=2632997e23" width="48%" alt="Top Languages" />
+  <img src="https://raw.githubusercontent.com/00xcyd/00xcyd/main/assets/repos.svg?v=4926228aea" width="48%" alt="Top repositories" />
 </p>
 
 <br>
@@ -191,10 +191,10 @@ The full feed lives at **[00xcyd.github.io/blog](https://00xcyd.github.io/blog/)
 ## // recent
 
 <!-- activity:start -->
-- [commented on #2757 in HKUDS/DeepTutor](https://github.com/HKUDS/DeepTutor/pull/2757#issuecomment-7398648395) · `2026-12-04`
-- [commented on #2757 in HKUDS/DeepTutor](https://github.com/HKUDS/DeepTutor/pull/2757#issuecomment-7398301138) · `2026-12-04`
-- [commented on #821 in BaaRai/ARTEX](https://github.com/BaaRai/ARTEX/pull/821#issuecomment-7396522153) · `2026-12-04`
-- [pushed to 00xcyd/crosspost](https://github.com/00xcyd/crosspost/commit/0ec0e15aef9c0fd7e5c63503457c6d6e20b83645) · `2026-12-03`
+- [pushed to 00xcyd/phishlens](https://github.com/00xcyd/phishlens/commit/4e1301127bc128f3d5a3e40d81612b64b813394f) · `2026-12-04`
+- [pushed to 00xcyd/sentinel](https://github.com/00xcyd/sentinel/commit/399e7939a3cf3b927c2a8139c76e5040fc6a2939) · `2026-12-04`
+- [pushed to 00xcyd/journal2](https://github.com/00xcyd/journal2/commit/3948d3e9f3f39c8214476687ca3d93301e560d84) · `2026-12-04`
+- [pushed to 00xcyd/posturelens](https://github.com/00xcyd/posturelens/commit/101314a0380fe8bc6b045c673ba5d864fe59550a) · `2026-12-04`
 <!-- activity:end -->
 
 <br>
