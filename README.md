@@ -42,15 +42,15 @@
 <br>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/00xcyd/00xcyd/main/assets/github-stats.svg?v=625b56beea" width="48%" alt="GitHub Stats" />
-  <img src="https://raw.githubusercontent.com/00xcyd/00xcyd/main/assets/streak.svg?v=783475a8a2" width="48%" alt="Streak" />
+  <img src="https://raw.githubusercontent.com/00xcyd/00xcyd/main/assets/github-stats.svg?v=0cb56487d6" width="48%" alt="GitHub Stats" />
+  <img src="https://raw.githubusercontent.com/00xcyd/00xcyd/main/assets/streak.svg?v=472df80daa" width="48%" alt="Streak" />
 </p>
 <p align="center">
-  <img src="https://raw.githubusercontent.com/00xcyd/00xcyd/main/assets/contributions.svg?v=40ef47a853" width="96%" alt="Contribution activity" />
+  <img src="https://raw.githubusercontent.com/00xcyd/00xcyd/main/assets/contributions.svg?v=94cda440a1" width="96%" alt="Contribution activity" />
 </p>
 <p align="center">
-  <img src="https://raw.githubusercontent.com/00xcyd/00xcyd/main/assets/top-languages.svg?v=9e017f12e9" width="48%" alt="Top Languages" />
-  <img src="https://raw.githubusercontent.com/00xcyd/00xcyd/main/assets/repos.svg?v=c8736896e5" width="48%" alt="Top repositories" />
+  <img src="https://raw.githubusercontent.com/00xcyd/00xcyd/main/assets/top-languages.svg?v=cd5ffd04b9" width="48%" alt="Top Languages" />
+  <img src="https://raw.githubusercontent.com/00xcyd/00xcyd/main/assets/repos.svg?v=4926228aea" width="48%" alt="Top repositories" />
 </p>
 
 <br>
@@ -106,7 +106,7 @@ I document the work, including the negatives:
 - [NVIDIA/garak #2481](https://github.com/NVIDIA/garak/issues/2481) — Encoding probes lose punctuation: morse() and nato() drop it from the payload · open
 - [BaaRai/ARTEX #317](https://github.com/BaaRai/ARTEX/issues/317) — ingest_bbot: scope_distance is trusted from output.json, but the allow-list is the only scope gate · **closed**
 
-<sub>states read live from GitHub on 2026-12-03 · narrative last reviewed 2026-12-03.</sub>
+<sub>states read live from GitHub on 2026-12-04 · narrative last reviewed 2026-12-03.</sub>
 <!-- upstream:end -->
 
 <br>
@@ -125,7 +125,7 @@ I document the work, including the negatives:
 | **[journal-starter](https://github.com/00xcyd/journal-starter)** | Learn to Cloud Phase 6 capstone: FastAPI journal on EKS with GitHub OIDC, External Secrets/IRSA, private RDS, HSTS, CloudTrail alarms, flow logs and CodeQL. | `Python` |  |
 | **[crosspost](https://github.com/00xcyd/crosspost)** | Local queue-based cross-poster for Bluesky, LinkedIn, X and Reddit: Markdown queue, launchd scheduling, independent delivery state. | `Node.js` |  |
 
-<sub>auto-synced from GitHub on 2026-12-03 — pinned and shipped projects first, then the newest pushes. Pins and descriptions live on GitHub; shipped links live in data/facts.json.</sub>
+<sub>auto-synced from GitHub on 2026-12-04 — pinned and shipped projects first, then the newest pushes. Pins and descriptions live on GitHub; shipped links live in data/facts.json.</sub>
 <!-- projects:end -->
 
 <br>
@@ -168,10 +168,10 @@ instead of assumed.
 The full feed lives at **[00xcyd.github.io/blog](https://00xcyd.github.io/blog/)**.
 
 <!-- writing:start -->
+- **[Eighteen Linux puzzles and the Terraform module behind them](https://00xcyd.github.io/blog/eighteen-linux-puzzles/)** — The Learn to Cloud Linux CTF is 18 CLI challenges wrapped in a small AWS module. The flags were the easy part; the reusable lessons were the provisioning, the detective work, and the teardown.
 - **[agentlens: calibrating a done claim when there is no marker](https://00xcyd.github.io/blog/agentlens-calibrating-a-done-claim/)** — A detector that infers done claims without a marker passed on the easy task, then three failed runs on the 3B model showed exactly where the rule was guessing.
 - **[rows three and four: the goal anchor and the typed bbot parser](https://00xcyd.github.io/blog/rows-three-and-four-goal-anchor-and-bbot-parser/)** — Goal drift and tool abuse both already had mitigations on main: a code-owned goal anchor closes every planner message, bbot output is parsed typed-only with inert free text, and command templates shell-quote target-influenced parameters before an intercept gate sees the call.
 - **[what four rows of an agent audit actually proved](https://00xcyd.github.io/blog/what-four-rows-of-an-agent-audit-actually-proved/)** — Four rows of the ARTEX audit ended with one merged patch and three negative results, and the useful part is the list of which protections are structural, which are advisory, and which switch turns them off.
-- **[plan hijacking row: the planner already reads the target as data](https://00xcyd.github.io/blog/plan-hijacking-row-the-planner-reads-data/)** — Row two of the ARTEX audit asks whether planner-facing summaries are marked as untrusted. On main at 22ae88a the answer is yes: a code-owned data rule plus a per-message nonce envelope frame every target-derived field, and a deterministic adversarial bench proves the frame survives a hostile page.
 <!-- writing:end -->
 
 <br>
@@ -179,10 +179,10 @@ The full feed lives at **[00xcyd.github.io/blog](https://00xcyd.github.io/blog/)
 ## // recent
 
 <!-- activity:start -->
-- [labeled pull request #17 in 00xcyd/journal-starter](https://github.com/00xcyd/journal-starter) · `2026-12-03`
+- [commented on #821 in BaaRai/ARTEX](https://github.com/BaaRai/ARTEX/pull/821#issuecomment-7396522153) · `2026-12-04`
+- [pushed to 00xcyd/crosspost](https://github.com/00xcyd/crosspost/commit/0ec0e15aef9c0fd7e5c63503457c6d6e20b83645) · `2026-12-03`
+- [merged pull request #19 in 00xcyd/journal-starter](https://github.com/00xcyd/journal-starter) · `2026-12-03`
 - [pushed to 00xcyd/cportscan](https://github.com/00xcyd/cportscan/commit/df52df1f7f369edfebe56678ff11a01ef9bdbe72) · `2026-12-03`
-- [pushed to 00xcyd/journal-starter](https://github.com/00xcyd/journal-starter/commits) · `2026-12-03`
-- [commented on #13806 in kubernetes-sigs/kubespray](https://github.com/kubernetes-sigs/kubespray/pull/13806#issuecomment-7375450030) · `2026-12-03`
 <!-- activity:end -->
 
 <br>
