@@ -193,7 +193,7 @@ The full feed lives at **[00xcyd.github.io/blog](https://00xcyd.github.io/blog/)
 <!-- activity:start -->
 - [pushed to 00xcyd/sentinel](https://github.com/00xcyd/sentinel/commits) · `2026-12-04`
 - [pushed to 00xcyd/phishlens](https://github.com/00xcyd/phishlens/commit/4e1301127bc128f3d5a3e40d81612b64b813394f) · `2026-12-04`
-- [pushed to 00xcyd/journal2](https://github.com/00xcyd/journal2/commit/3948d3e9f3f39c8214476687ca3d93301e560d84) · `2026-12-04`
+- [pushed to 00xcyd/journal2](https://github.com/00xcyd/journal2/commits) · `2026-12-04`
 - [pushed to 00xcyd/posturelens](https://github.com/00xcyd/posturelens/commit/101314a0380fe8bc6b045c673ba5d864fe59550a) · `2026-12-04`
 <!-- activity:end -->
 
