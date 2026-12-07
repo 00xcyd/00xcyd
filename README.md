@@ -42,15 +42,15 @@
 <br>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/00xcyd/00xcyd/main/assets/github-stats.svg?v=4544db4b1d" width="48%" alt="GitHub Stats" />
-  <img src="https://raw.githubusercontent.com/00xcyd/00xcyd/main/assets/streak.svg?v=b07be94a52" width="48%" alt="Streak" />
+  <img src="https://raw.githubusercontent.com/00xcyd/00xcyd/main/assets/github-stats.svg?v=a0ea89143b" width="48%" alt="GitHub Stats" />
+  <img src="https://raw.githubusercontent.com/00xcyd/00xcyd/main/assets/streak.svg?v=e0d4ff6945" width="48%" alt="Streak" />
 </p>
 <p align="center">
-  <img src="https://raw.githubusercontent.com/00xcyd/00xcyd/main/assets/contributions.svg?v=252f647cfa" width="96%" alt="Contribution activity" />
+  <img src="https://raw.githubusercontent.com/00xcyd/00xcyd/main/assets/contributions.svg?v=83a50b953d" width="96%" alt="Contribution activity" />
 </p>
 <p align="center">
-  <img src="https://raw.githubusercontent.com/00xcyd/00xcyd/main/assets/top-languages.svg?v=3b2c0c4bf4" width="48%" alt="Top Languages" />
-  <img src="https://raw.githubusercontent.com/00xcyd/00xcyd/main/assets/repos.svg?v=a8baa58239" width="48%" alt="Top repositories" />
+  <img src="https://raw.githubusercontent.com/00xcyd/00xcyd/main/assets/top-languages.svg?v=bbc0967301" width="48%" alt="Top Languages" />
+  <img src="https://raw.githubusercontent.com/00xcyd/00xcyd/main/assets/repos.svg?v=39488bdf2c" width="48%" alt="Top repositories" />
 </p>
 
 <br>
@@ -107,16 +107,16 @@ I document the work, including the negatives:
 
 **also opened upstream** · found by search in the last 180 days
 
-- [kubernetes-sigs/kubespray #13806](https://github.com/kubernetes-sigs/kubespray/pull/13806) — etcd: drop empty SAN entries from the cert config · open
 - [BaaRai/ARTEX #821](https://github.com/BaaRai/ARTEX/pull/821) — sandbox: enforce task and global block rules on egress · open
+- [BaaRai/ARTEX #1072](https://github.com/BaaRai/ARTEX/pull/1072) — sandbox: enforce deny rules on egress (821-A) · open
+- [kubernetes-sigs/kubespray #13806](https://github.com/kubernetes-sigs/kubespray/pull/13806) — etcd: drop empty SAN entries from the cert config · closed without merge
 - [BaaRai/ARTEX #799](https://github.com/BaaRai/ARTEX/issues/799) — [install] Rootless Podman: verify sandbox networking, cgroups and workspace ownership (follow-up to #742) · open
 - [BaaRai/ARTEX #798](https://github.com/BaaRai/ARTEX/pull/798) — sandbox: make the runner Docker socket configurable (rootless Podman, #742) · **merged**
 - [BaaRai/ARTEX #819](https://github.com/BaaRai/ARTEX/pull/819) — sandbox: regression test for target-supplied artifact classes · **merged**
 - [HKUDS/DeepTutor #2663](https://github.com/HKUDS/DeepTutor/pull/2663) — fix: caller-authored confirm payloads bypass the generation waypoint cap · open
 - [NVIDIA/garak #2481](https://github.com/NVIDIA/garak/issues/2481) — Encoding probes lose punctuation: morse() and nato() drop it from the payload · open
-- [BaaRai/ARTEX #317](https://github.com/BaaRai/ARTEX/issues/317) — ingest_bbot: scope_distance is trusted from output.json, but the allow-list is the only scope gate · **closed**
 
-<sub>states read live from GitHub on 2026-12-06 · narrative last reviewed 2026-12-04.</sub>
+<sub>states read live from GitHub on 2026-12-07 · narrative last reviewed 2026-12-04.</sub>
 <!-- upstream:end -->
 
 <br>
@@ -137,7 +137,7 @@ I document the work, including the negatives:
 | **[journal-starter](https://github.com/00xcyd/journal-starter)** | Learn to Cloud Phase 6 capstone: FastAPI journal on EKS with GitHub OIDC, External Secrets/IRSA, private RDS, HSTS, CloudTrail alarms, flow logs and CodeQL. | `Python` |  |
 | **[crosspost](https://github.com/00xcyd/crosspost)** | Local queue-based cross-poster for Bluesky, LinkedIn, X and Reddit: Markdown queue, launchd scheduling, independent delivery state. | `Node.js` |  |
 
-<sub>auto-synced from GitHub on 2026-12-06 — pinned and shipped projects first, then the newest pushes. Pins and descriptions live on GitHub; shipped links live in data/facts.json.</sub>
+<sub>auto-synced from GitHub on 2026-12-07 — pinned and shipped projects first, then the newest pushes. Pins and descriptions live on GitHub; shipped links live in data/facts.json.</sub>
 <!-- projects:end -->
 
 <br>
@@ -194,7 +194,7 @@ The full feed lives at **[00xcyd.github.io/blog](https://00xcyd.github.io/blog/)
 - [pushed to 00xcyd/sentinel](https://github.com/00xcyd/sentinel/commits) · `2026-12-04`
 - [pushed to 00xcyd/phishlens](https://github.com/00xcyd/phishlens/commit/4e1301127bc128f3d5a3e40d81612b64b813394f) · `2026-12-04`
 - [pushed to 00xcyd/journal2](https://github.com/00xcyd/journal2/commits) · `2026-12-04`
-- [pushed to 00xcyd/posturelens](https://github.com/00xcyd/posturelens/commit/101314a0380fe8bc6b045c673ba5d864fe59550a) · `2026-12-04`
+- [pushed to 00xcyd/posturelens](https://github.com/00xcyd/posturelens/commits) · `2026-12-04`
 <!-- activity:end -->
 
 <br>
