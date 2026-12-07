@@ -191,10 +191,10 @@ The full feed lives at **[00xcyd.github.io/blog](https://00xcyd.github.io/blog/)
 ## // recent
 
 <!-- activity:start -->
-- [pushed to 00xcyd/sentinel](https://github.com/00xcyd/sentinel/commits) · `2026-12-04`
-- [pushed to 00xcyd/phishlens](https://github.com/00xcyd/phishlens/commit/4e1301127bc128f3d5a3e40d81612b64b813394f) · `2026-12-04`
-- [pushed to 00xcyd/journal2](https://github.com/00xcyd/journal2/commits) · `2026-12-04`
-- [pushed to 00xcyd/posturelens](https://github.com/00xcyd/posturelens/commits) · `2026-12-04`
+- [commented on #821 in BaaRai/ARTEX](https://github.com/BaaRai/ARTEX/pull/821#issuecomment-7465916885) · `2026-12-06`
+- [opened pull request #1072 in BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) · `2026-12-06`
+- [commented on #13806 in kubernetes-sigs/kubespray](https://github.com/kubernetes-sigs/kubespray/pull/13806#issuecomment-7465598737) · `2026-12-06`
+- [closed pull request #13806 in kubernetes-sigs/kubespray](https://github.com/kubernetes-sigs/kubespray) · `2026-12-06`
 <!-- activity:end -->
 
 <br>
