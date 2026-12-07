@@ -42,7 +42,7 @@
 <br>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/00xcyd/00xcyd/main/assets/github-stats.svg?v=a0ea89143b" width="48%" alt="GitHub Stats" />
+  <img src="https://raw.githubusercontent.com/00xcyd/00xcyd/main/assets/github-stats.svg?v=7248c09ab3" width="48%" alt="GitHub Stats" />
   <img src="https://raw.githubusercontent.com/00xcyd/00xcyd/main/assets/streak.svg?v=e0d4ff6945" width="48%" alt="Streak" />
 </p>
 <p align="center">
@@ -107,8 +107,8 @@ I document the work, including the negatives:
 
 **also opened upstream** · found by search in the last 180 days
 
-- [BaaRai/ARTEX #821](https://github.com/BaaRai/ARTEX/pull/821) — sandbox: enforce task and global block rules on egress · open
 - [BaaRai/ARTEX #1072](https://github.com/BaaRai/ARTEX/pull/1072) — sandbox: enforce deny rules on egress (821-A) · open
+- [BaaRai/ARTEX #821](https://github.com/BaaRai/ARTEX/pull/821) — sandbox: enforce task and global block rules on egress · open
 - [kubernetes-sigs/kubespray #13806](https://github.com/kubernetes-sigs/kubespray/pull/13806) — etcd: drop empty SAN entries from the cert config · closed without merge
 - [BaaRai/ARTEX #799](https://github.com/BaaRai/ARTEX/issues/799) — [install] Rootless Podman: verify sandbox networking, cgroups and workspace ownership (follow-up to #742) · open
 - [BaaRai/ARTEX #798](https://github.com/BaaRai/ARTEX/pull/798) — sandbox: make the runner Docker socket configurable (rootless Podman, #742) · **merged**
