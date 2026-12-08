@@ -42,15 +42,15 @@
 <br>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/00xcyd/00xcyd/main/assets/github-stats.svg?v=7248c09ab3" width="48%" alt="GitHub Stats" />
-  <img src="https://raw.githubusercontent.com/00xcyd/00xcyd/main/assets/streak.svg?v=e0d4ff6945" width="48%" alt="Streak" />
+  <img src="https://raw.githubusercontent.com/00xcyd/00xcyd/main/assets/github-stats.svg?v=5fc5780160" width="48%" alt="GitHub Stats" />
+  <img src="https://raw.githubusercontent.com/00xcyd/00xcyd/main/assets/streak.svg?v=fd86e58fbe" width="48%" alt="Streak" />
 </p>
 <p align="center">
-  <img src="https://raw.githubusercontent.com/00xcyd/00xcyd/main/assets/contributions.svg?v=83a50b953d" width="96%" alt="Contribution activity" />
+  <img src="https://raw.githubusercontent.com/00xcyd/00xcyd/main/assets/contributions.svg?v=f5cf468091" width="96%" alt="Contribution activity" />
 </p>
 <p align="center">
-  <img src="https://raw.githubusercontent.com/00xcyd/00xcyd/main/assets/top-languages.svg?v=bbc0967301" width="48%" alt="Top Languages" />
-  <img src="https://raw.githubusercontent.com/00xcyd/00xcyd/main/assets/repos.svg?v=39488bdf2c" width="48%" alt="Top repositories" />
+  <img src="https://raw.githubusercontent.com/00xcyd/00xcyd/main/assets/top-languages.svg?v=968b541bf9" width="48%" alt="Top Languages" />
+  <img src="https://raw.githubusercontent.com/00xcyd/00xcyd/main/assets/repos.svg?v=6c2944125e" width="48%" alt="Top repositories" />
 </p>
 
 <br>
@@ -116,7 +116,7 @@ I document the work, including the negatives:
 - [HKUDS/DeepTutor #2663](https://github.com/HKUDS/DeepTutor/pull/2663) — fix: caller-authored confirm payloads bypass the generation waypoint cap · open
 - [NVIDIA/garak #2481](https://github.com/NVIDIA/garak/issues/2481) — Encoding probes lose punctuation: morse() and nato() drop it from the payload · open
 
-<sub>states read live from GitHub on 2026-12-07 · narrative last reviewed 2026-12-04.</sub>
+<sub>states read live from GitHub on 2026-12-08 · narrative last reviewed 2026-12-04.</sub>
 <!-- upstream:end -->
 
 <br>
@@ -137,7 +137,7 @@ I document the work, including the negatives:
 | **[journal-starter](https://github.com/00xcyd/journal-starter)** | Learn to Cloud Phase 6 capstone: FastAPI journal on EKS with GitHub OIDC, External Secrets/IRSA, private RDS, HSTS, CloudTrail alarms, flow logs and CodeQL. | `Python` |  |
 | **[crosspost](https://github.com/00xcyd/crosspost)** | Local queue-based cross-poster for Bluesky, LinkedIn, X and Reddit: Markdown queue, launchd scheduling, independent delivery state. | `Node.js` |  |
 
-<sub>auto-synced from GitHub on 2026-12-07 — pinned and shipped projects first, then the newest pushes. Pins and descriptions live on GitHub; shipped links live in data/facts.json.</sub>
+<sub>auto-synced from GitHub on 2026-12-08 — pinned and shipped projects first, then the newest pushes. Pins and descriptions live on GitHub; shipped links live in data/facts.json.</sub>
 <!-- projects:end -->
 
 <br>
