@@ -42,11 +42,11 @@
 <br>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/00xcyd/00xcyd/main/assets/github-stats.svg?v=5fc5780160" width="48%" alt="GitHub Stats" />
-  <img src="https://raw.githubusercontent.com/00xcyd/00xcyd/main/assets/streak.svg?v=fd86e58fbe" width="48%" alt="Streak" />
+  <img src="https://raw.githubusercontent.com/00xcyd/00xcyd/main/assets/github-stats.svg?v=44b32c44e5" width="48%" alt="GitHub Stats" />
+  <img src="https://raw.githubusercontent.com/00xcyd/00xcyd/main/assets/streak.svg?v=08eecb0527" width="48%" alt="Streak" />
 </p>
 <p align="center">
-  <img src="https://raw.githubusercontent.com/00xcyd/00xcyd/main/assets/contributions.svg?v=f5cf468091" width="96%" alt="Contribution activity" />
+  <img src="https://raw.githubusercontent.com/00xcyd/00xcyd/main/assets/contributions.svg?v=a58f4f6842" width="96%" alt="Contribution activity" />
 </p>
 <p align="center">
   <img src="https://raw.githubusercontent.com/00xcyd/00xcyd/main/assets/top-languages.svg?v=968b541bf9" width="48%" alt="Top Languages" />
@@ -193,8 +193,8 @@ The full feed lives at **[00xcyd.github.io/blog](https://00xcyd.github.io/blog/)
 <!-- activity:start -->
 - [commented on #821 in BaaRai/ARTEX](https://github.com/BaaRai/ARTEX/pull/821#issuecomment-7465916885) · `2026-12-06`
 - [opened pull request #1072 in BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) · `2026-12-06`
+- [created branch fix/802-deny-egress-a in 00xcyd/ARTEX](https://github.com/00xcyd/ARTEX) · `2026-12-06`
 - [commented on #13806 in kubernetes-sigs/kubespray](https://github.com/kubernetes-sigs/kubespray/pull/13806#issuecomment-7465598737) · `2026-12-06`
-- [closed pull request #13806 in kubernetes-sigs/kubespray](https://github.com/kubernetes-sigs/kubespray) · `2026-12-06`
 <!-- activity:end -->
 
 <br>
