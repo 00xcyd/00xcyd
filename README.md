@@ -42,7 +42,7 @@
 <br>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/00xcyd/00xcyd/main/assets/github-stats.svg?v=65347bb1d2" width="48%" alt="GitHub Stats" />
+  <img src="https://raw.githubusercontent.com/00xcyd/00xcyd/main/assets/github-stats.svg?v=2a26f3e943" width="48%" alt="GitHub Stats" />
   <img src="https://raw.githubusercontent.com/00xcyd/00xcyd/main/assets/streak.svg?v=5fcf68ea40" width="48%" alt="Streak" />
 </p>
 <p align="center">
@@ -101,7 +101,7 @@ I document the work, including the negatives:
 | **[BaaRai/ARTEX #469](https://github.com/BaaRai/ARTEX/pull/469)** | the `factProvenance` doc comment sat on the struct's closing brace, so it documented nothing | **merged** — the comment now sits on the field it describes |
 | **[NVIDIA/garak #2480](https://github.com/NVIDIA/garak/pull/2480)** | `nato()` mapped A-Z only and silently dropped every digit, so the probe scored text the target was never shown; 56 of 163 shipped payloads carry digits | **merged** — digits now map to the ICAO alphabet (Niner for 9), 186 pass |
 | **[HKUDS/DeepTutor #2757](https://github.com/HKUDS/DeepTutor/pull/2757)** | tool calls cut off by the output cap were still dispatched in the non-chat loops, and the explorer never captured `finish_reason` at all | **merged** — one choke-point guard plus the missing capture, 22/22 CI green |
-| **[HKUDS/DeepTutor #2753](https://github.com/HKUDS/DeepTutor/issues/2753)** | the truncation guard covers the chat path only: the same cut-off tool calls reach five dispatch sites outside it | open — filed with a runtime repro: a scripted truncated round, the real dispatch code, and a real Obsidian vault that gets mutated while history records a fabricated success |
+| **[HKUDS/DeepTutor #2753](https://github.com/HKUDS/DeepTutor/issues/2753)** | the truncation guard covers the chat path only: the same cut-off tool calls reach five dispatch sites outside it | **closed** — filed with a runtime repro: a scripted truncated round, the real dispatch code, and a real Obsidian vault that gets mutated while history records a fabricated success |
 | **[ppggff/vagrant-qemu #96](https://github.com/ppggff/vagrant-qemu/issues/96)** | provider reported `stopped` while the QEMU process was alive, once the tmp-dir pidfile vanished | reopened — the fix shipped in 0.8.0: runtime state moved into a project-local run dir, migrated and verified on both of my VMs; what removed the old directory is still unidentified |
 | **[waydroid/waydroid #2472](https://github.com/waydroid/waydroid/issues/2472)** | LXC `mount (rw, move)` denied by AppArmor blocks container start on kernel 7.x | open — awaiting maintainer input |
 
