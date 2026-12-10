@@ -42,15 +42,15 @@
 <br>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/00xcyd/00xcyd/main/assets/github-stats.svg?v=2a26f3e943" width="48%" alt="GitHub Stats" />
-  <img src="https://raw.githubusercontent.com/00xcyd/00xcyd/main/assets/streak.svg?v=5fcf68ea40" width="48%" alt="Streak" />
+  <img src="https://raw.githubusercontent.com/00xcyd/00xcyd/main/assets/github-stats.svg?v=ad4aa86160" width="48%" alt="GitHub Stats" />
+  <img src="https://raw.githubusercontent.com/00xcyd/00xcyd/main/assets/streak.svg?v=93beafd23d" width="48%" alt="Streak" />
 </p>
 <p align="center">
-  <img src="https://raw.githubusercontent.com/00xcyd/00xcyd/main/assets/contributions.svg?v=fc16df6025" width="96%" alt="Contribution activity" />
+  <img src="https://raw.githubusercontent.com/00xcyd/00xcyd/main/assets/contributions.svg?v=724f56a763" width="96%" alt="Contribution activity" />
 </p>
 <p align="center">
-  <img src="https://raw.githubusercontent.com/00xcyd/00xcyd/main/assets/top-languages.svg?v=a0f8cd824d" width="48%" alt="Top Languages" />
-  <img src="https://raw.githubusercontent.com/00xcyd/00xcyd/main/assets/repos.svg?v=f6a0e91707" width="48%" alt="Top repositories" />
+  <img src="https://raw.githubusercontent.com/00xcyd/00xcyd/main/assets/top-languages.svg?v=d4e631a5f8" width="48%" alt="Top Languages" />
+  <img src="https://raw.githubusercontent.com/00xcyd/00xcyd/main/assets/repos.svg?v=f81c0e67d3" width="48%" alt="Top repositories" />
 </p>
 
 <br>
@@ -116,7 +116,7 @@ I document the work, including the negatives:
 - [BaaRai/ARTEX #819](https://github.com/BaaRai/ARTEX/pull/819) — sandbox: regression test for target-supplied artifact classes · **merged**
 - [NVIDIA/garak #2481](https://github.com/NVIDIA/garak/issues/2481) — Encoding probes lose punctuation: morse() and nato() drop it from the payload · open
 
-<sub>states read live from GitHub on 2026-12-09 · narrative last reviewed 2026-12-04.</sub>
+<sub>states read live from GitHub on 2026-12-10 · narrative last reviewed 2026-12-04.</sub>
 <!-- upstream:end -->
 
 <br>
@@ -137,7 +137,7 @@ I document the work, including the negatives:
 | **[journal-starter](https://github.com/00xcyd/journal-starter)** | Learn to Cloud Phase 6 capstone: FastAPI journal on EKS with GitHub OIDC, External Secrets/IRSA, private RDS, HSTS, CloudTrail alarms, flow logs and CodeQL. | `Python` |  |
 | **[crosspost](https://github.com/00xcyd/crosspost)** | Local queue-based cross-poster for Bluesky, LinkedIn, X and Reddit: Markdown queue, launchd scheduling, independent delivery state. | `Node.js` |  |
 
-<sub>auto-synced from GitHub on 2026-12-09 — pinned and shipped projects first, then the newest pushes. Pins and descriptions live on GitHub; shipped links live in data/facts.json.</sub>
+<sub>auto-synced from GitHub on 2026-12-10 — pinned and shipped projects first, then the newest pushes. Pins and descriptions live on GitHub; shipped links live in data/facts.json.</sub>
 <!-- projects:end -->
 
 <br>
@@ -192,9 +192,9 @@ The full feed lives at **[00xcyd.github.io/blog](https://00xcyd.github.io/blog/)
 
 <!-- activity:start -->
 - [commented on #1072 in BaaRai/ARTEX](https://github.com/BaaRai/ARTEX/pull/1072#issuecomment-7529251932) · `2026-12-08`
+- [pushed to 00xcyd/ARTEX](https://github.com/00xcyd/ARTEX/commits) · `2026-12-08`
 - [commented on #821 in BaaRai/ARTEX](https://github.com/BaaRai/ARTEX/pull/821#issuecomment-7465916885) · `2026-12-06`
 - [opened pull request #1072 in BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) · `2026-12-06`
-- [created branch fix/802-deny-egress-a in 00xcyd/ARTEX](https://github.com/00xcyd/ARTEX) · `2026-12-06`
 <!-- activity:end -->
 
 <br>
