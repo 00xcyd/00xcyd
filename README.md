@@ -42,15 +42,15 @@
 <br>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/00xcyd/00xcyd/main/assets/github-stats.svg?v=8ea1e7b83d" width="48%" alt="GitHub Stats" />
-  <img src="https://raw.githubusercontent.com/00xcyd/00xcyd/main/assets/streak.svg?v=832a1df6ee" width="48%" alt="Streak" />
+  <img src="https://raw.githubusercontent.com/00xcyd/00xcyd/main/assets/github-stats.svg?v=6b31662b37" width="48%" alt="GitHub Stats" />
+  <img src="https://raw.githubusercontent.com/00xcyd/00xcyd/main/assets/streak.svg?v=1efaec33c3" width="48%" alt="Streak" />
 </p>
 <p align="center">
-  <img src="https://raw.githubusercontent.com/00xcyd/00xcyd/main/assets/contributions.svg?v=f09cd99f33" width="96%" alt="Contribution activity" />
+  <img src="https://raw.githubusercontent.com/00xcyd/00xcyd/main/assets/contributions.svg?v=83d03cb248" width="96%" alt="Contribution activity" />
 </p>
 <p align="center">
-  <img src="https://raw.githubusercontent.com/00xcyd/00xcyd/main/assets/top-languages.svg?v=7339ca0215" width="48%" alt="Top Languages" />
-  <img src="https://raw.githubusercontent.com/00xcyd/00xcyd/main/assets/repos.svg?v=e900bd66d7" width="48%" alt="Top repositories" />
+  <img src="https://raw.githubusercontent.com/00xcyd/00xcyd/main/assets/top-languages.svg?v=60bb5a788d" width="48%" alt="Top Languages" />
+  <img src="https://raw.githubusercontent.com/00xcyd/00xcyd/main/assets/repos.svg?v=d5ef1fddd4" width="48%" alt="Top repositories" />
 </p>
 
 <br>
@@ -107,8 +107,8 @@ I document the work, including the negatives:
 
 **also opened upstream** · found by search in the last 180 days
 
+- [HKUDS/DeepTutor #3412](https://github.com/HKUDS/DeepTutor/pull/3412) — test(api): pin the confirm route's waypoint cap through create_topic · **merged**
 - [BaaRai/ARTEX #1072](https://github.com/BaaRai/ARTEX/pull/1072) — sandbox: enforce deny rules on egress (821-A) · **merged**
-- [HKUDS/DeepTutor #3412](https://github.com/HKUDS/DeepTutor/pull/3412) — test(api): pin the confirm route's waypoint cap through create_topic · open
 - [HKUDS/DeepTutor #2663](https://github.com/HKUDS/DeepTutor/pull/2663) — fix: caller-authored confirm payloads bypass the generation waypoint cap · **merged**
 - [BaaRai/ARTEX #821](https://github.com/BaaRai/ARTEX/pull/821) — sandbox: enforce task and global block rules on egress · open
 - [kubernetes-sigs/kubespray #13806](https://github.com/kubernetes-sigs/kubespray/pull/13806) — etcd: drop empty SAN entries from the cert config · closed without merge
@@ -116,7 +116,7 @@ I document the work, including the negatives:
 - [BaaRai/ARTEX #798](https://github.com/BaaRai/ARTEX/pull/798) — sandbox: make the runner Docker socket configurable (rootless Podman, #742) · **merged**
 - [BaaRai/ARTEX #819](https://github.com/BaaRai/ARTEX/pull/819) — sandbox: regression test for target-supplied artifact classes · **merged**
 
-<sub>states read live from GitHub on 2026-12-11 · narrative last reviewed 2026-12-04.</sub>
+<sub>states read live from GitHub on 2026-12-12 · narrative last reviewed 2026-12-04.</sub>
 <!-- upstream:end -->
 
 <br>
@@ -137,7 +137,7 @@ I document the work, including the negatives:
 | **[journal-starter](https://github.com/00xcyd/journal-starter)** | Learn to Cloud Phase 6 capstone: FastAPI journal on EKS with GitHub OIDC, External Secrets/IRSA, private RDS, HSTS, CloudTrail alarms, flow logs and CodeQL. | `Python` |  |
 | **[crosspost](https://github.com/00xcyd/crosspost)** | Local queue-based cross-poster for Bluesky, LinkedIn, X and Reddit: Markdown queue, launchd scheduling, independent delivery state. | `Node.js` |  |
 
-<sub>auto-synced from GitHub on 2026-12-11 — pinned and shipped projects first, then the newest pushes. Pins and descriptions live on GitHub; shipped links live in data/facts.json.</sub>
+<sub>auto-synced from GitHub on 2026-12-12 — pinned and shipped projects first, then the newest pushes. Pins and descriptions live on GitHub; shipped links live in data/facts.json.</sub>
 <!-- projects:end -->
 
 <br>
@@ -191,10 +191,10 @@ The full feed lives at **[00xcyd.github.io/blog](https://00xcyd.github.io/blog/)
 ## // recent
 
 <!-- activity:start -->
+- [commented on #1118 in BaaRai/ARTEX](https://github.com/BaaRai/ARTEX/pull/1118#issuecomment-7635736767) · `2026-12-11`
 - [commented on #3412 in HKUDS/DeepTutor](https://github.com/HKUDS/DeepTutor/pull/3412#issuecomment-7592653221) · `2026-12-10`
 - [pushed to 00xcyd/txn-agent](https://github.com/00xcyd/txn-agent/commit/b738ca8dd934f686790023450fe6d246c08ba24d) · `2026-12-10`
 - [commented on #2663 in HKUDS/DeepTutor](https://github.com/HKUDS/DeepTutor/pull/2663#issuecomment-7591669268) · `2026-12-10`
-- [opened pull request #3412 in HKUDS/DeepTutor](https://github.com/HKUDS/DeepTutor) · `2026-12-10`
 <!-- activity:end -->
 
 <br>
