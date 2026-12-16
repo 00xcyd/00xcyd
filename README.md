@@ -191,10 +191,10 @@ The full feed lives at **[00xcyd.github.io/blog](https://00xcyd.github.io/blog/)
 ## // recent
 
 <!-- activity:start -->
+- [commented on #2 in 00xcyd/00xcyd](https://github.com/00xcyd/00xcyd/pull/2#issuecomment-7746715803) · `2026-12-15`
 - [pushed to 00xcyd/crosspost](https://github.com/00xcyd/crosspost/commit/6a77c15ce1cd976ae37e5c42b3e8e5ec0c110cae) · `2026-12-12`
 - [commented on #1118 in BaaRai/ARTEX](https://github.com/BaaRai/ARTEX/pull/1118#issuecomment-7635736767) · `2026-12-11`
 - [commented on #3412 in HKUDS/DeepTutor](https://github.com/HKUDS/DeepTutor/pull/3412#issuecomment-7592653221) · `2026-12-10`
-- [pushed to 00xcyd/DeepTutor](https://github.com/00xcyd/DeepTutor/commits) · `2026-12-10`
 <!-- activity:end -->
 
 <br>
