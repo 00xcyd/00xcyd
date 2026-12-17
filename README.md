@@ -42,15 +42,15 @@
 <br>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/00xcyd/00xcyd/main/assets/github-stats.svg?v=3bf5a6a5c1" width="48%" alt="GitHub Stats" />
-  <img src="https://raw.githubusercontent.com/00xcyd/00xcyd/main/assets/streak.svg?v=fdd34ea550" width="48%" alt="Streak" />
+  <img src="https://raw.githubusercontent.com/00xcyd/00xcyd/main/assets/github-stats.svg?v=09365ee3a5" width="48%" alt="GitHub Stats" />
+  <img src="https://raw.githubusercontent.com/00xcyd/00xcyd/main/assets/streak.svg?v=3379dbc976" width="48%" alt="Streak" />
 </p>
 <p align="center">
-  <img src="https://raw.githubusercontent.com/00xcyd/00xcyd/main/assets/contributions.svg?v=5df542ef98" width="96%" alt="Contribution activity" />
+  <img src="https://raw.githubusercontent.com/00xcyd/00xcyd/main/assets/contributions.svg?v=f5827182c0" width="96%" alt="Contribution activity" />
 </p>
 <p align="center">
-  <img src="https://raw.githubusercontent.com/00xcyd/00xcyd/main/assets/top-languages.svg?v=741c7b62a1" width="48%" alt="Top Languages" />
-  <img src="https://raw.githubusercontent.com/00xcyd/00xcyd/main/assets/repos.svg?v=3f60e464b8" width="48%" alt="Top repositories" />
+  <img src="https://raw.githubusercontent.com/00xcyd/00xcyd/main/assets/top-languages.svg?v=34ad1a663e" width="48%" alt="Top Languages" />
+  <img src="https://raw.githubusercontent.com/00xcyd/00xcyd/main/assets/repos.svg?v=df405f1351" width="48%" alt="Top repositories" />
 </p>
 
 <br>
@@ -116,7 +116,7 @@ I document the work, including the negatives:
 - [BaaRai/ARTEX #798](https://github.com/BaaRai/ARTEX/pull/798) — sandbox: make the runner Docker socket configurable (rootless Podman, #742) · **merged**
 - [BaaRai/ARTEX #819](https://github.com/BaaRai/ARTEX/pull/819) — sandbox: regression test for target-supplied artifact classes · **merged**
 
-<sub>states read live from GitHub on 2026-12-16 · narrative last reviewed 2026-12-04.</sub>
+<sub>states read live from GitHub on 2026-12-17 · narrative last reviewed 2026-12-04.</sub>
 <!-- upstream:end -->
 
 <br>
@@ -137,7 +137,7 @@ I document the work, including the negatives:
 | **[journal-starter](https://github.com/00xcyd/journal-starter)** | Learn to Cloud Phase 6 capstone: FastAPI journal on EKS with GitHub OIDC, External Secrets/IRSA, private RDS, HSTS, CloudTrail alarms, flow logs and CodeQL. | `Python` |  |
 | **[crosspost](https://github.com/00xcyd/crosspost)** | Local queue-based cross-poster for Bluesky, LinkedIn, X and Reddit: Markdown queue, launchd scheduling, independent delivery state. | `Node.js` |  |
 
-<sub>auto-synced from GitHub on 2026-12-16 — pinned and shipped projects first, then the newest pushes. Pins and descriptions live on GitHub; shipped links live in data/facts.json.</sub>
+<sub>auto-synced from GitHub on 2026-12-17 — pinned and shipped projects first, then the newest pushes. Pins and descriptions live on GitHub; shipped links live in data/facts.json.</sub>
 <!-- projects:end -->
 
 <br>
