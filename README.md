@@ -26,7 +26,7 @@
 <!-- stack:start -->
 <p><strong>languages</strong></p>
 
-<p><img alt="Python" src="https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white" /> <img alt="Rust" src="https://img.shields.io/badge/-Rust-000000?style=flat-square&logo=rust&logoColor=white" /> <img alt="JavaScript" src="https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" /> <img alt="TypeScript" src="https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" /> <img alt="Svelte" src="https://img.shields.io/badge/-Svelte-555555?style=flat-square" /> <img alt="Shell" src="https://img.shields.io/badge/-Shell-4EAA25?style=flat-square&logo=gnubash&logoColor=white" /> <img alt="Ruby" src="https://img.shields.io/badge/-Ruby-CC342D?style=flat-square&logo=ruby&logoColor=white" /> <img alt="Go" src="https://img.shields.io/badge/-Go-00ADD8?style=flat-square&logo=go&logoColor=white" /> <img alt="C" src="https://img.shields.io/badge/-C-555555?style=flat-square&logo=c&logoColor=white" /></p>
+<p><img alt="Python" src="https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white" /> <img alt="Rust" src="https://img.shields.io/badge/-Rust-000000?style=flat-square&logo=rust&logoColor=white" /> <img alt="JavaScript" src="https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" /> <img alt="TypeScript" src="https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" /> <img alt="Svelte" src="https://img.shields.io/badge/-Svelte-555555?style=flat-square" /> <img alt="Kotlin" src="https://img.shields.io/badge/-Kotlin-555555?style=flat-square" /> <img alt="Shell" src="https://img.shields.io/badge/-Shell-4EAA25?style=flat-square&logo=gnubash&logoColor=white" /> <img alt="Ruby" src="https://img.shields.io/badge/-Ruby-CC342D?style=flat-square&logo=ruby&logoColor=white" /> <img alt="Go" src="https://img.shields.io/badge/-Go-00ADD8?style=flat-square&logo=go&logoColor=white" /> <img alt="C" src="https://img.shields.io/badge/-C-555555?style=flat-square&logo=c&logoColor=white" /></p>
 
 <p><strong>frameworks &amp; runtime</strong></p>
 
@@ -42,15 +42,15 @@
 <br>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/00xcyd/00xcyd/main/assets/github-stats.svg?v=40620d4a6a" width="48%" alt="GitHub Stats" />
-  <img src="https://raw.githubusercontent.com/00xcyd/00xcyd/main/assets/streak.svg?v=95e83ecad5" width="48%" alt="Streak" />
+  <img src="https://raw.githubusercontent.com/00xcyd/00xcyd/main/assets/github-stats.svg?v=e18266e1d3" width="48%" alt="GitHub Stats" />
+  <img src="https://raw.githubusercontent.com/00xcyd/00xcyd/main/assets/streak.svg?v=f72295e882" width="48%" alt="Streak" />
 </p>
 <p align="center">
-  <img src="https://raw.githubusercontent.com/00xcyd/00xcyd/main/assets/contributions.svg?v=a6ae75f0af" width="96%" alt="Contribution activity" />
+  <img src="https://raw.githubusercontent.com/00xcyd/00xcyd/main/assets/contributions.svg?v=b72397cb1a" width="96%" alt="Contribution activity" />
 </p>
 <p align="center">
-  <img src="https://raw.githubusercontent.com/00xcyd/00xcyd/main/assets/top-languages.svg?v=f8cd14ac84" width="48%" alt="Top Languages" />
-  <img src="https://raw.githubusercontent.com/00xcyd/00xcyd/main/assets/repos.svg?v=92d94e54a1" width="48%" alt="Top repositories" />
+  <img src="https://raw.githubusercontent.com/00xcyd/00xcyd/main/assets/top-languages.svg?v=69f1dc0e4e" width="48%" alt="Top Languages" />
+  <img src="https://raw.githubusercontent.com/00xcyd/00xcyd/main/assets/repos.svg?v=42e70135f9" width="48%" alt="Top repositories" />
 </p>
 
 <br>
@@ -116,7 +116,7 @@ I document the work, including the negatives:
 - [BaaRai/ARTEX #799](https://github.com/BaaRai/ARTEX/issues/799) — [install] Rootless Podman: verify sandbox networking, cgroups and workspace ownership (follow-up to #742) · open
 - [BaaRai/ARTEX #798](https://github.com/BaaRai/ARTEX/pull/798) — sandbox: make the runner Docker socket configurable (rootless Podman, #742) · **merged**
 
-<sub>states read live from GitHub on 2026-12-18 · narrative last reviewed 2026-12-04.</sub>
+<sub>states read live from GitHub on 2026-12-19 · narrative last reviewed 2026-12-04.</sub>
 <!-- upstream:end -->
 
 <br>
@@ -137,7 +137,7 @@ I document the work, including the negatives:
 | **[journal-starter](https://github.com/00xcyd/journal-starter)** | Learn to Cloud Phase 6 capstone: FastAPI journal on EKS with GitHub OIDC, External Secrets/IRSA, private RDS, HSTS, CloudTrail alarms, flow logs and CodeQL. | `Python` |  |
 | **[crosspost](https://github.com/00xcyd/crosspost)** | Local queue-based cross-poster for Bluesky, LinkedIn, X and Reddit: Markdown queue, launchd scheduling, independent delivery state. | `Node.js` |  |
 
-<sub>auto-synced from GitHub on 2026-12-18 — pinned and shipped projects first, then the newest pushes. Pins and descriptions live on GitHub; shipped links live in data/facts.json.</sub>
+<sub>auto-synced from GitHub on 2026-12-19 — pinned and shipped projects first, then the newest pushes. Pins and descriptions live on GitHub; shipped links live in data/facts.json.</sub>
 <!-- projects:end -->
 
 <br>
