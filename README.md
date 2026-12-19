@@ -26,7 +26,7 @@
 <!-- stack:start -->
 <p><strong>languages</strong></p>
 
-<p><img alt="Python" src="https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white" /> <img alt="Rust" src="https://img.shields.io/badge/-Rust-000000?style=flat-square&logo=rust&logoColor=white" /> <img alt="JavaScript" src="https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" /> <img alt="TypeScript" src="https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" /> <img alt="Svelte" src="https://img.shields.io/badge/-Svelte-555555?style=flat-square" /> <img alt="Kotlin" src="https://img.shields.io/badge/-Kotlin-555555?style=flat-square" /> <img alt="Shell" src="https://img.shields.io/badge/-Shell-4EAA25?style=flat-square&logo=gnubash&logoColor=white" /> <img alt="Ruby" src="https://img.shields.io/badge/-Ruby-CC342D?style=flat-square&logo=ruby&logoColor=white" /> <img alt="Go" src="https://img.shields.io/badge/-Go-00ADD8?style=flat-square&logo=go&logoColor=white" /> <img alt="C" src="https://img.shields.io/badge/-C-555555?style=flat-square&logo=c&logoColor=white" /></p>
+<p><img alt="Python" src="https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white" /> <img alt="Rust" src="https://img.shields.io/badge/-Rust-000000?style=flat-square&logo=rust&logoColor=white" /> <img alt="JavaScript" src="https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" /> <img alt="Kotlin" src="https://img.shields.io/badge/-Kotlin-555555?style=flat-square" /> <img alt="TypeScript" src="https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" /> <img alt="Svelte" src="https://img.shields.io/badge/-Svelte-555555?style=flat-square" /> <img alt="Shell" src="https://img.shields.io/badge/-Shell-4EAA25?style=flat-square&logo=gnubash&logoColor=white" /> <img alt="Ruby" src="https://img.shields.io/badge/-Ruby-CC342D?style=flat-square&logo=ruby&logoColor=white" /> <img alt="Go" src="https://img.shields.io/badge/-Go-00ADD8?style=flat-square&logo=go&logoColor=white" /> <img alt="C" src="https://img.shields.io/badge/-C-555555?style=flat-square&logo=c&logoColor=white" /></p>
 
 <p><strong>frameworks &amp; runtime</strong></p>
 
@@ -42,14 +42,14 @@
 <br>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/00xcyd/00xcyd/main/assets/github-stats.svg?v=e18266e1d3" width="48%" alt="GitHub Stats" />
-  <img src="https://raw.githubusercontent.com/00xcyd/00xcyd/main/assets/streak.svg?v=f72295e882" width="48%" alt="Streak" />
+  <img src="https://raw.githubusercontent.com/00xcyd/00xcyd/main/assets/github-stats.svg?v=59e2075e67" width="48%" alt="GitHub Stats" />
+  <img src="https://raw.githubusercontent.com/00xcyd/00xcyd/main/assets/streak.svg?v=235a784187" width="48%" alt="Streak" />
 </p>
 <p align="center">
-  <img src="https://raw.githubusercontent.com/00xcyd/00xcyd/main/assets/contributions.svg?v=b72397cb1a" width="96%" alt="Contribution activity" />
+  <img src="https://raw.githubusercontent.com/00xcyd/00xcyd/main/assets/contributions.svg?v=a034098c85" width="96%" alt="Contribution activity" />
 </p>
 <p align="center">
-  <img src="https://raw.githubusercontent.com/00xcyd/00xcyd/main/assets/top-languages.svg?v=69f1dc0e4e" width="48%" alt="Top Languages" />
+  <img src="https://raw.githubusercontent.com/00xcyd/00xcyd/main/assets/top-languages.svg?v=40ba2a7e03" width="48%" alt="Top Languages" />
   <img src="https://raw.githubusercontent.com/00xcyd/00xcyd/main/assets/repos.svg?v=42e70135f9" width="48%" alt="Top repositories" />
 </p>
 
@@ -191,10 +191,10 @@ The full feed lives at **[00xcyd.github.io/blog](https://00xcyd.github.io/blog/)
 ## // recent
 
 <!-- activity:start -->
-- [commented on #2 in 00xcyd/00xcyd](https://github.com/00xcyd/00xcyd/pull/2#issuecomment-7746715803) · `2026-12-15`
-- [pushed to 00xcyd/crosspost](https://github.com/00xcyd/crosspost/commit/6a77c15ce1cd976ae37e5c42b3e8e5ec0c110cae) · `2026-12-12`
-- [commented on #1118 in BaaRai/ARTEX](https://github.com/BaaRai/ARTEX/pull/1118#issuecomment-7635736767) · `2026-12-11`
-- [commented on #3412 in HKUDS/DeepTutor](https://github.com/HKUDS/DeepTutor/pull/3412#issuecomment-7592653221) · `2026-12-10`
+- [pushed to 00xcyd/signally](https://github.com/00xcyd/signally/commit/ba658e481fd2e06829d2cc6d98e62048fb8a19ca) · `2026-12-19`
+- [released v1.1.1 in 00xcyd/signally](https://github.com/00xcyd/signally/releases/tag/v1.1.1) · `2026-12-19`
+- [pushed to 00xcyd/signally](https://github.com/00xcyd/signally/commit/1f0a883bdad8a80b1baad79c851d1e2da7bd7fae) · `2026-12-19`
+- [pushed to 00xcyd/signally](https://github.com/00xcyd/signally/commit/1ea8e6ec1c3d39492820b5b4761ae69dbcc6df78) · `2026-12-19`
 <!-- activity:end -->
 
 <br>
