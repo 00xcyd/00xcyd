@@ -42,7 +42,7 @@
 <br>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/00xcyd/00xcyd/main/assets/github-stats.svg?v=2066e32b67" width="48%" alt="GitHub Stats" />
+  <img src="https://raw.githubusercontent.com/00xcyd/00xcyd/main/assets/github-stats.svg?v=5cc98b7c85" width="48%" alt="GitHub Stats" />
   <img src="https://raw.githubusercontent.com/00xcyd/00xcyd/main/assets/streak.svg?v=235a784187" width="48%" alt="Streak" />
 </p>
 <p align="center">
@@ -193,7 +193,7 @@ The full feed lives at **[00xcyd.github.io/blog](https://00xcyd.github.io/blog/)
 <!-- activity:start -->
 - [pushed to 00xcyd/signally](https://github.com/00xcyd/signally/commit/ba658e481fd2e06829d2cc6d98e62048fb8a19ca) · `2026-12-19`
 - [released v1.1.1 in 00xcyd/signally](https://github.com/00xcyd/signally/releases/tag/v1.1.1) · `2026-12-19`
-- [pushed to 00xcyd/signally](https://github.com/00xcyd/signally/commit/1f0a883bdad8a80b1baad79c851d1e2da7bd7fae) · `2026-12-19`
+- [pushed to 00xcyd/signally](https://github.com/00xcyd/signally/commits) · `2026-12-19`
 - [pushed to 00xcyd/signally](https://github.com/00xcyd/signally/commit/1ea8e6ec1c3d39492820b5b4761ae69dbcc6df78) · `2026-12-19`
 <!-- activity:end -->
 
