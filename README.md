@@ -191,10 +191,10 @@ The full feed lives at **[00xcyd.github.io/blog](https://00xcyd.github.io/blog/)
 ## // recent
 
 <!-- activity:start -->
-- [pushed to 00xcyd/signally](https://github.com/00xcyd/signally/commit/ba658e481fd2e06829d2cc6d98e62048fb8a19ca) · `2026-12-19`
+- [pushed to 00xcyd/signally](https://github.com/00xcyd/signally/commits) · `2026-12-19`
 - [released v1.1.1 in 00xcyd/signally](https://github.com/00xcyd/signally/releases/tag/v1.1.1) · `2026-12-19`
 - [pushed to 00xcyd/signally](https://github.com/00xcyd/signally/commit/1f0a883bdad8a80b1baad79c851d1e2da7bd7fae) · `2026-12-19`
-- [released v1.0.1 in 00xcyd/signally](https://github.com/00xcyd/signally/releases/tag/v1.0.1) · `2026-12-19`
+- [pushed to 00xcyd/signally](https://github.com/00xcyd/signally/commit/1ea8e6ec1c3d39492820b5b4761ae69dbcc6df78) · `2026-12-19`
 <!-- activity:end -->
 
 <br>
