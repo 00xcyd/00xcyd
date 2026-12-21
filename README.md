@@ -42,15 +42,15 @@
 <br>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/00xcyd/00xcyd/main/assets/github-stats.svg?v=33679782e4" width="48%" alt="GitHub Stats" />
-  <img src="https://raw.githubusercontent.com/00xcyd/00xcyd/main/assets/streak.svg?v=f004709cb0" width="48%" alt="Streak" />
+  <img src="https://raw.githubusercontent.com/00xcyd/00xcyd/main/assets/github-stats.svg?v=7374251800" width="48%" alt="GitHub Stats" />
+  <img src="https://raw.githubusercontent.com/00xcyd/00xcyd/main/assets/streak.svg?v=d32e4281fe" width="48%" alt="Streak" />
 </p>
 <p align="center">
-  <img src="https://raw.githubusercontent.com/00xcyd/00xcyd/main/assets/contributions.svg?v=65bf3dafad" width="96%" alt="Contribution activity" />
+  <img src="https://raw.githubusercontent.com/00xcyd/00xcyd/main/assets/contributions.svg?v=d5d985a43b" width="96%" alt="Contribution activity" />
 </p>
 <p align="center">
-  <img src="https://raw.githubusercontent.com/00xcyd/00xcyd/main/assets/top-languages.svg?v=07eff7a6df" width="48%" alt="Top Languages" />
-  <img src="https://raw.githubusercontent.com/00xcyd/00xcyd/main/assets/repos.svg?v=49c3f84f85" width="48%" alt="Top repositories" />
+  <img src="https://raw.githubusercontent.com/00xcyd/00xcyd/main/assets/top-languages.svg?v=73a9a5cfa3" width="48%" alt="Top Languages" />
+  <img src="https://raw.githubusercontent.com/00xcyd/00xcyd/main/assets/repos.svg?v=e60063c8b1" width="48%" alt="Top repositories" />
 </p>
 
 <br>
@@ -194,10 +194,10 @@ The full feed lives at **[00xcyd.github.io/blog](https://00xcyd.github.io/blog/)
 ## // recent
 
 <!-- activity:start -->
-- [opened pull request #4 in 00xcyd/txn-agent](https://github.com/00xcyd/txn-agent) · `2026-12-21`
-- [opened issue #3 in 00xcyd/txn-agent](https://github.com/00xcyd/txn-agent/issues/3) · `2026-12-21`
-- [commented on #2481 in NVIDIA/garak](https://github.com/NVIDIA/garak/issues/2481#issuecomment-7913608119) · `2026-12-21`
-- [pushed to 00xcyd/signally](https://github.com/00xcyd/signally/commits) · `2026-12-19`
+- [opened pull request #5 in 00xcyd/txn-agent](https://github.com/00xcyd/txn-agent) · `2026-12-21`
+- [commented on #358 in cisco-ai-defense/skill-scanner](https://github.com/cisco-ai-defense/skill-scanner/issues/358#issuecomment-7921993017) · `2026-12-21`
+- [closed issue #3 in 00xcyd/txn-agent](https://github.com/00xcyd/txn-agent/issues/3) · `2026-12-21`
+- [pushed to 00xcyd/txn-agent](https://github.com/00xcyd/txn-agent/commit/2137b55d54dc964cccfc71412afc42552faed0e6) · `2026-12-21`
 <!-- activity:end -->
 
 <br>
