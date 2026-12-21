@@ -75,24 +75,6 @@ Full-stack product engineer in Accra, Ghana (UTC+0). I take products from zero t
 **[cportscan](https://github.com/00xcyd/cportscan)** (Rust rebuild complete) — the C port scanner now has a Rust rebuild on main: a concurrent CLI plus an Axum/SQLx web service with the same SQLite schema and UI. On loopback, 65,535 ports at a 100 ms timeout: C 1.66 s, Rust 1.15 s at 500 workers, and both found the same 20 open ports.
 <!-- now:end -->
 
-## // experience
-
-<!-- experience:start -->
-**Engineering Lead — Rites to Rights** — Keldork Global Innovations · Jan 2025 – Present · Grant-funded (Global Affairs Canada) · Accra, Ghana
-
-- Own the product end to end: requirements with the programme team, consent and access rules modelled first, then the TypeScript/Next.js/Node web app and REST APIs over PostgreSQL, MySQL and MongoDB; Docker deployment and production on GCP.
-- Shipped the AI layer behind an SMS/USSD service usable from basic phones: intent handling, OWASP-aligned RBAC, audit logging, and PII/consent rules under the Ghana Data Protection Act and EU data protection regulations.
-- Run the post-launch loop: monitoring, incident response, backup and disaster recovery; built SQL analytics and Power BI dashboards over CommCare HQ field data for programme managers and donors.
-
-**Founder & Full-Stack Developer** — Nano Link Services · Mar 2023 – Present · Independent client work · Accra, Ghana
-
-- Built and shipped full-stack web apps and CMS platforms for small businesses in Next.js, TypeScript, Node.js and Shadcn/UI: requirements, build, deployment and ongoing support.
-- Designed REST APIs and PostgreSQL/MySQL/MongoDB models for reporting and operations; set up OWASP-aligned RBAC, containerised with Docker and deployed on Vercel.
-
-**Product & Data (contract)** — Opportunity International · Jan 2026 – Sep 2026 · Mastercard Foundation / CAPPLUS
-
-- Designed a value-chain dashboard tracking field data for 300+ farmers on CommCare HQ.
-- Trained 200 staff and community members (aged 15–35) in digital tools and structured data collection.
 
 **Independent Full-Stack Developer** — Freelance ecommerce for small businesses · 2019 – Mar 2023 · Remote
 
@@ -101,38 +83,6 @@ Full-stack product engineer in Accra, Ghana (UTC+0). I take products from zero t
 <sub>Earlier: IT Technician, Electoral Commission of Ghana (2017–2018) · RF Technician, SWAP Telecoms (2016)</sub>
 <!-- experience:end -->
 
-## // education
-
-<!-- education:start -->
-- **MSc, Cybersecurity and Digital Forensics** — Kwame Nkrumah University of Science and Technology, Kumasi · 2025 – present (thesis stage, 2027)
-- **BSc, Telecommunications Engineering** — Ghana Communication Technology University, Accra · 2013 – 2017
-- **AWS AI Practitioner Challenge** — Udacity · Apr 2026
-<!-- education:end -->
-
-## // security research
-
-I document the work, including the negatives:
-
-- **[security-toolkit](https://github.com/00xcyd/security-toolkit)** — MIT, dependency-free tools for nonce-laundering XSS: a bundle scanner (`nonce_scan.py`) and a rate-limited recon fetcher.
-- **Nonce-laundering trace** — traced a server value into a nonce'd inline script in an authorized commerce program, then proved the server sanitised it. [write-up](https://00xcyd.github.io/blog/deeplink-gadget-trace/)
-- **Basecamp / HEY recon** — the public marketing surface ships no CSP nonce at all; the testable class lives in the authenticated app. [program landscape](https://00xcyd.github.io/blog/bounty-program-landscape/)
-- **Available for scoped security review** — fixed-scope JS/CSP/auth reviews with evidence-backed reports. [services](https://00xcyd.github.io/freelance/)
-
-## // cloud security
-
-**[journal-starter](https://github.com/00xcyd/journal-starter)** — Learn to Cloud Phase 6 capstone: FastAPI journal on EKS with GitHub OIDC, ECR, External Secrets + IRSA, private RDS, HTTPS/HSTS, CloudTrail alarms, VPC flow logs, and advanced CodeQL. A temporary CloudFront/WAF lab blocked SQLi/XSS with 403; the AWS environment was torn down after verification. [README](https://github.com/00xcyd/journal-starter#readme) · [retrospective](https://github.com/00xcyd/journal-starter/blob/main/docs/security-capstone.md)
-
-**[crosspost](https://github.com/00xcyd/crosspost)** — local, queue-based cross-poster for Bluesky, LinkedIn, X, and Reddit: Markdown posts, launchd scheduling, independent delivery state, no database or cloud service holding tokens. Built so I could publish the capstone without handing another SaaS my OAuth tokens.
-
-## // security engineering
-
-**[PostureLens](https://github.com/00xcyd/posturelens)** — read-only AWS posture dashboard: STS assume-role with an ExternalId, S3/open-security-group/IAM/CloudTrail checks, a synthetic demo scanner, Terraform, and a 29-second [walkthrough](https://github.com/00xcyd/posturelens/blob/main/docs/demo.mp4). Live validation moved the account from 4 findings to 2 after revoking an orphaned public SSH rule and enabling multi-region CloudTrail.
-
-**[Journal 2.0](https://github.com/00xcyd/journal2)** — secure multi-user journal: sessions, per-entry ownership checks, IDOR regression tests, audit log, and a server-rendered UI. The test suite proves user B gets 404 on both read and delete of user A's entry.
-
-**[Sentinel](https://github.com/00xcyd/sentinel)** — incident-response case manager: timeline, four-phase runbook, SHA-256 evidence registry, postmortem, RBAC, and audit. The viewer role is read-only; evidence bytes are hashed and discarded.
-
-**[PhishLens](https://github.com/00xcyd/phishlens)** — email-header triage: claimed SPF/DKIM/DMARC results, From/Reply-To mismatch, lookalike and punycode domains, defanged URLs, and a deliberately SSRF-safe no-fetch design.
 
 ## // upstream work
 
