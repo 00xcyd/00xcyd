@@ -30,11 +30,11 @@
 
 <p><strong>frameworks &amp; runtime</strong></p>
 
-<p><img alt="FastAPI" src="https://img.shields.io/badge/-FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" /> <img alt="React" src="https://img.shields.io/badge/-React-61DAFB?style=flat-square&logo=react&logoColor=black" /> <img alt="Next.js" src="https://img.shields.io/badge/-Next.js-000000?style=flat-square&logo=next.js&logoColor=white" /> <img alt="Node.js" src="https://img.shields.io/badge/-Node.js-339933?style=flat-square&logo=node.js&logoColor=white" /> <img alt="Ollama" src="https://img.shields.io/badge/-Ollama-000000?style=flat-square&logo=ollama&logoColor=white" /></p>
+<p><img alt="FastAPI" src="https://img.shields.io/badge/-FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" /> <img alt="React" src="https://img.shields.io/badge/-React-61DAFB?style=flat-square&logo=react&logoColor=black" /> <img alt="Next.js" src="https://img.shields.io/badge/-Next.js-000000?style=flat-square&logo=next.js&logoColor=white" /> <img alt="Node.js" src="https://img.shields.io/badge/-Node.js-339933?style=flat-square&logo=node.js&logoColor=white" /> <img alt="Ollama" src="https://img.shields.io/badge/-Ollama-000000?style=flat-square&logo=ollama&logoColor=white" /> <img alt="SvelteKit" src="https://img.shields.io/badge/-SvelteKit-FF3E00?style=flat-square&logo=svelte&logoColor=white" /></p>
 
 <p><strong>infrastructure &amp; data</strong></p>
 
-<p><img alt="Stripe" src="https://img.shields.io/badge/-Stripe-635BFF?style=flat-square&logo=stripe&logoColor=white" /> <img alt="Terraform" src="https://img.shields.io/badge/-Terraform-7B42BC?style=flat-square&logo=terraform&logoColor=white" /> <img alt="Homebrew" src="https://img.shields.io/badge/-Homebrew-FBB040?style=flat-square&logo=homebrew&logoColor=black" /> <img alt="PostgreSQL" src="https://img.shields.io/badge/-PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" /> <img alt="Hasura" src="https://img.shields.io/badge/-Hasura-1571DA?style=flat-square&logo=hasura&logoColor=white" /> <img alt="Docker" src="https://img.shields.io/badge/-Docker-2496ED?style=flat-square&logo=docker&logoColor=white" /> <img alt="Kubernetes" src="https://img.shields.io/badge/-Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white" /> <img alt="AWS" src="https://img.shields.io/badge/-AWS-FF9900?style=flat-square&logo=amazonwebservices&logoColor=white" /> <img alt="Vagrant" src="https://img.shields.io/badge/-Vagrant-1563FF?style=flat-square&logo=vagrant&logoColor=white" /> <img alt="RF / LAN / WAN" src="https://img.shields.io/badge/-RF%20%2F%20LAN%20%2F%20WAN-1589F6?style=flat-square&logo=enable&logoColor=white" /></p>
+<p><img alt="Stripe" src="https://img.shields.io/badge/-Stripe-635BFF?style=flat-square&logo=stripe&logoColor=white" /> <img alt="Terraform" src="https://img.shields.io/badge/-Terraform-7B42BC?style=flat-square&logo=terraform&logoColor=white" /> <img alt="Homebrew" src="https://img.shields.io/badge/-Homebrew-FBB040?style=flat-square&logo=homebrew&logoColor=black" /> <img alt="PostgreSQL" src="https://img.shields.io/badge/-PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" /> <img alt="Hasura" src="https://img.shields.io/badge/-Hasura-1571DA?style=flat-square&logo=hasura&logoColor=white" /> <img alt="Docker" src="https://img.shields.io/badge/-Docker-2496ED?style=flat-square&logo=docker&logoColor=white" /> <img alt="Kubernetes" src="https://img.shields.io/badge/-Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white" /> <img alt="AWS" src="https://img.shields.io/badge/-AWS-FF9900?style=flat-square&logo=amazonwebservices&logoColor=white" /> <img alt="Vagrant" src="https://img.shields.io/badge/-Vagrant-1563FF?style=flat-square&logo=vagrant&logoColor=white" /> <img alt="RF / LAN / WAN" src="https://img.shields.io/badge/-RF%20%2F%20LAN%20%2F%20WAN-1589F6?style=flat-square&logo=enable&logoColor=white" /> <img alt="MySQL" src="https://img.shields.io/badge/-MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" /> <img alt="MongoDB" src="https://img.shields.io/badge/-MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" /> <img alt="Vercel" src="https://img.shields.io/badge/-Vercel-000000?style=flat-square&logo=vercel&logoColor=white" /></p>
 <!-- stack:end -->
 
 </div>
@@ -50,20 +50,64 @@
 </p>
 <p align="center">
   <img src="https://raw.githubusercontent.com/00xcyd/00xcyd/main/assets/top-languages.svg?v=07eff7a6df" width="48%" alt="Top Languages" />
-  <img src="https://raw.githubusercontent.com/00xcyd/00xcyd/main/assets/repos.svg?v=03508791c6" width="48%" alt="Top repositories" />
+  <img src="https://raw.githubusercontent.com/00xcyd/00xcyd/main/assets/repos.svg?v=e3f3f9b560" width="48%" alt="Top repositories" />
 </p>
 
 <br>
 
+## // about
+
+<!-- about:start -->
+Full-stack product engineer in Accra, Ghana (UTC+0). I take products from zero to production and keep them running: TypeScript, React, Next.js and Node on the product side; Python, FastAPI and deterministic policy gates for agent systems. Engineering Lead for Rites to Rights (Keldork Global Innovations, Jan 2025–present) and founder of Nano Link Services (Mar 2023–present). Open to full-stack builds and scoped security review: [00xcyd.github.io/freelance/](https://00xcyd.github.io/freelance/).
+<!-- about:end -->
+
 ## // now building
 
 <!-- now:start -->
+**[txn-agent](https://github.com/00xcyd/txn-agent)** (v0.4.5 package · MIT) — safety-first transaction layer for purchasing agents: search, rank, revalidate, deterministic policy gate, human approval and idempotent checkout, with an append-only audit log. The Python stdlib-only core runs a real tool-use loop; the FastAPI service adds per-tenant keys, fail-closed HTTP approvals and Stripe off-session PaymentIntents. 70 tests and a 12-case golden-set eval gate CI (trace-based scoring for both outcome and gate decision; the first run scored 9/12 and exposed two real defects, now fixed at 12/12). The SvelteKit 5 + TypeScript ops console serves at /ops and runs with seeded data as a static demo. [live demo](https://00xcyd.github.io/txn-agent/)
+
+**[Signally](https://github.com/00xcyd/signally)** (v1.1.1 · Kotlin) — offline Wi-Fi & cell survey for Android: 2D/3D/satellite/terrain maps, OUI vendor lookup, cell area labels, exports and a background log. v1.1.1 (19 Dec 2026) added Greater Accra (Ghana) area labels, satellite/terrain mosaics and Accra demo data. No INTERNET permission, no trackers.
+
 **getmocha.world** (private repo) — remote job matching that ranks postings before the crowd, then writes your application documents from your own answers: screening questionnaires, CV reads with an honest percentage, cover letters + application emails. Built fail-soft by contract — every AI path has a deterministic fallback, so the product never breaks when the model dies. Kept honest by countables: a real-server jest suite (105 tests across 18 suites), a 62-check HTTP acceptance battery against the live engine, and a browser probe that walks the auth + apply flow on every verify.
 
 **AgentLens** (in progress) — a harness that scores coding models on first-attempt accuracy instead of final state: fixed tasks in isolated workspaces, a snapshot at every "done" claim, hidden shell checks the agent never sees, and rule-based findings (false done, skipped verification, silenced checks) that point at transcript event numbers instead of opinions. Phase 1 has real local runs through the streamed driver: qwen2.5:7b-instruct and qwen2.5:3b each ran the demo task on 3 independent seeds — 6/6 first-try, 0/6 false dones — and `compare` refuses to rank a model on fewer than 3 distinct seeds. Phase 2 now infers done claims from unmarked sessions behind a calibration gate: on the durable 15-run corpus it scores 1.000 event precision and 10/10 first-claim agreement, up from 0.769 before the negative guards, and inferred checkpoints stay observational and unscored. A hosted Claude run is the next step. [how it measures](https://00xcyd.github.io/blog/agentlens-first-try-accuracy/) · [calibrating a done claim](https://00xcyd.github.io/blog/agentlens-calibrating-a-done-claim/)
 
 **[cportscan](https://github.com/00xcyd/cportscan)** (Rust rebuild complete) — the C port scanner now has a Rust rebuild on main: a concurrent CLI plus an Axum/SQLx web service with the same SQLite schema and UI. On loopback, 65,535 ports at a 100 ms timeout: C 1.66 s, Rust 1.15 s at 500 workers, and both found the same 20 open ports.
 <!-- now:end -->
+
+## // experience
+
+<!-- experience:start -->
+**Engineering Lead — Rites to Rights** — Keldork Global Innovations · Jan 2025 – Present · Grant-funded (Global Affairs Canada) · Accra, Ghana
+
+- Own the product end to end: requirements with the programme team, consent and access rules modelled first, then the TypeScript/Next.js/Node web app and REST APIs over PostgreSQL, MySQL and MongoDB; Docker deployment and production on GCP.
+- Shipped the AI layer behind an SMS/USSD service usable from basic phones: intent handling, OWASP-aligned RBAC, audit logging, and PII/consent rules under the Ghana Data Protection Act and EU data protection regulations.
+- Run the post-launch loop: monitoring, incident response, backup and disaster recovery; built SQL analytics and Power BI dashboards over CommCare HQ field data for programme managers and donors.
+
+**Founder & Full-Stack Developer** — Nano Link Services · Mar 2023 – Present · Independent client work · Accra, Ghana
+
+- Built and shipped full-stack web apps and CMS platforms for small businesses in Next.js, TypeScript, Node.js and Shadcn/UI: requirements, build, deployment and ongoing support.
+- Designed REST APIs and PostgreSQL/MySQL/MongoDB models for reporting and operations; set up OWASP-aligned RBAC, containerised with Docker and deployed on Vercel.
+
+**Product & Data (contract)** — Opportunity International · Jan 2026 – Sep 2026 · Mastercard Foundation / CAPPLUS
+
+- Designed a value-chain dashboard tracking field data for 300+ farmers on CommCare HQ.
+- Trained 200 staff and community members (aged 15–35) in digital tools and structured data collection.
+
+**Independent Full-Stack Developer** — Freelance ecommerce for small businesses · 2019 – Mar 2023 · Remote
+
+- Delivered ecommerce websites for small businesses end to end: design, build, deployment and ongoing support.
+
+<sub>Earlier: IT Technician, Electoral Commission of Ghana (2017–2018) · RF Technician, SWAP Telecoms (2016)</sub>
+<!-- experience:end -->
+
+## // education
+
+<!-- education:start -->
+- **MSc, Cybersecurity and Digital Forensics** — Kwame Nkrumah University of Science and Technology, Kumasi · 2025 – present (thesis stage, 2027)
+- **BSc, Telecommunications Engineering** — Ghana Communication Technology University, Accra · 2013 – 2017
+- **AWS AI Practitioner Challenge** — Udacity · Apr 2026
+<!-- education:end -->
 
 ## // security research
 
@@ -116,7 +160,7 @@ I document the work, including the negatives:
 - [BaaRai/ARTEX #799](https://github.com/BaaRai/ARTEX/issues/799) — [install] Rootless Podman: verify sandbox networking, cgroups and workspace ownership (follow-up to #742) · open
 - [BaaRai/ARTEX #798](https://github.com/BaaRai/ARTEX/pull/798) — sandbox: make the runner Docker socket configurable (rootless Podman, #742) · **merged**
 
-<sub>states read live from GitHub on 2026-12-21 · narrative last reviewed 2026-12-04.</sub>
+<sub>states read live from GitHub on 2026-12-21 · narrative last reviewed 2026-12-21.</sub>
 <!-- upstream:end -->
 
 <br>
@@ -127,9 +171,10 @@ I document the work, including the negatives:
 | project | what it does | stack | |
 |---|---|---|---|
 | **[footorrent](https://github.com/00xcyd/footorrent)** | A BitTorrent client in one ~3 MB Rust binary: full CLI, local web UI, prebuilt for macOS, Linux and Windows. Write-up: 00xcyd.github.io/blog/footorrent-3-5-0-magnets-that-work/ | `Rust` | ★ 3 |
-| **[txn-agent](https://github.com/00xcyd/txn-agent)** | Safety-first transaction layer for purchasing agents: deterministic policy gate, human approvals, idempotent checkout | `Python` | ★ 2 |
 | **[dns-watch](https://github.com/00xcyd/dns-watch)** | dnswatch — a small, dependency-free DNS drift watcher (cron + plain-text log). Free forever. | `Shell` |  |
 | **[cportscan](https://github.com/00xcyd/cportscan)** | A concurrent TCP port scanner in Rust: CLI + Axum/SQLx web UI, with the original C scanner kept for comparison. | `Rust` |  |
+| **[txn-agent](https://github.com/00xcyd/txn-agent)** | Safety-first transaction layer for purchasing agents: deterministic policy gate, human approvals, idempotent checkout, FastAPI service and a SvelteKit/TypeScript ops console. Live demo: 00xcyd.github.io/txn-agent/ | `Python · SvelteKit` |  |
+| **[signally](https://github.com/00xcyd/signally)** | Offline Wi-Fi & cell survey for Android: 2D/3D/satellite/terrain maps, OUI vendor lookup, cell area labels, exports and a background log. No INTERNET permission, no trackers. | `Kotlin` |  |
 | **[posturelens](https://github.com/00xcyd/posturelens)** | Read-only AWS posture dashboard: STS assume-role + ExternalId, S3/security-group/IAM/CloudTrail checks, Terraform, live validation and a demo walkthrough. | `Python` |  |
 | **[journal2](https://github.com/00xcyd/journal2)** | Secure multi-user journal: sessions, per-entry ownership checks, IDOR regression tests, audit log and a server-rendered UI. | `Python` |  |
 | **[sentinel](https://github.com/00xcyd/sentinel)** | Incident-response case manager: timeline, four-phase runbook, SHA-256 evidence registry, postmortem, RBAC and audit. | `Python` |  |
@@ -145,6 +190,14 @@ I document the work, including the negatives:
 ## // recently shipped
 
 <!-- shipped:start -->
+**txn-agent v0.4.4** — Safety-first transaction layer for purchasing agents: deterministic policy gate, human approvals, idempotent checkout, a FastAPI service with Stripe PaymentIntents and a SvelteKit 5 + TypeScript ops console · released 2026-10-06 · [release notes](https://github.com/00xcyd/txn-agent/releases/tag/v0.4.4) · [source](https://github.com/00xcyd/txn-agent) · [live demo](https://00xcyd.github.io/txn-agent/)
+
+70 tests and a 12-case golden-set eval gate CI, scoring both the final tool outcome and the gate decision from the audit trace; the first run scored 9/12 and exposed two real defects (a model-built cart could check out past the user's budget, and the price-drift check was unreachable through the tool path), both fixed to 12/12. The SvelteKit 5 + TypeScript ops console serves at /ops or as a seeded static demo; the console redesign and live demo shipped on main through Dec 2026 (package version 0.4.5; latest GitHub release tag v0.4.4).
+
+**Signally v1.1.1** — Offline Wi-Fi & cell survey for Android: 2D/3D/satellite/terrain maps, OUI vendor lookup, cell area labels, exports and a background log. No INTERNET permission, no trackers. · released 2026-12-19 · [release notes](https://github.com/00xcyd/signally/releases/tag/v1.1.1) · [source](https://github.com/00xcyd/signally)
+
+v1.1.1 (19 Dec 2026) adds Greater Accra (Ghana) area labels, satellite/terrain mosaics and Accra demo data; the Kotlin app also ships as 1.0.0, 1.0.1 and 1.1.0.
+
 **Footorrent v3.7.0** — pause from the terminal (type `p` and Enter to park the workers between blocks) and Linux arm64 archives · released 2026-11-10 · [release notes](https://github.com/00xcyd/footorrent/releases/tag/v3.7.0) · [source](https://github.com/00xcyd/footorrent) · [write-up](https://00xcyd.github.io/blog/footorrent-3-5-0-magnets-that-work/)
 
 The 3.5.0 magnet rebuild: metadata is fetched and verified before anything touches disk, so the window shows the real name, size and file list, then asks where to save. Measured on a magnet whose own trackers were all dead: resolve in 17–42 s, 129,302,391 bytes and 11 files reported before writing, then 917 KB downloaded in the first minute across 6 peers.

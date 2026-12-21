@@ -1,9 +1,26 @@
 {
-  "reviewed": "2026-12-04",
+  "reviewed": "2026-12-21",
   "projects": {
-    "ignore": ["makefun-news-image-01", "makefun-oneliners"],
-    "stack": { "cportscan": "Rust" },
+    "ignore": [
+      "makefun-news-image-01",
+      "makefun-oneliners"
+    ],
+    "stack": {
+      "cportscan": "Rust"
+    },
     "include": [
+      {
+        "name": "txn-agent",
+        "url": "https://github.com/00xcyd/txn-agent",
+        "description": "Safety-first transaction layer for purchasing agents: deterministic policy gate, human approvals, idempotent checkout, FastAPI service and a SvelteKit/TypeScript ops console. Live demo: 00xcyd.github.io/txn-agent/",
+        "stack": "Python · SvelteKit"
+      },
+      {
+        "name": "signally",
+        "url": "https://github.com/00xcyd/signally",
+        "description": "Offline Wi-Fi & cell survey for Android: 2D/3D/satellite/terrain maps, OUI vendor lookup, cell area labels, exports and a background log. No INTERNET permission, no trackers.",
+        "stack": "Kotlin"
+      },
       {
         "name": "posturelens",
         "url": "https://github.com/00xcyd/posturelens",
@@ -110,6 +127,19 @@
   ],
   "shipped": [
     {
+      "label": "txn-agent",
+      "repo": "00xcyd/txn-agent",
+      "summary": "Safety-first transaction layer for purchasing agents: deterministic policy gate, human approvals, idempotent checkout, a FastAPI service with Stripe PaymentIntents and a SvelteKit 5 + TypeScript ops console",
+      "demo": "https://00xcyd.github.io/txn-agent/",
+      "detail": "70 tests and a 12-case golden-set eval gate CI, scoring both the final tool outcome and the gate decision from the audit trace; the first run scored 9/12 and exposed two real defects (a model-built cart could check out past the user's budget, and the price-drift check was unreachable through the tool path), both fixed to 12/12. The SvelteKit 5 + TypeScript ops console serves at /ops or as a seeded static demo; the console redesign and live demo shipped on main through Dec 2026 (package version 0.4.5; latest GitHub release tag v0.4.4)."
+    },
+    {
+      "label": "Signally",
+      "repo": "00xcyd/signally",
+      "summary": "Offline Wi-Fi & cell survey for Android: 2D/3D/satellite/terrain maps, OUI vendor lookup, cell area labels, exports and a background log. No INTERNET permission, no trackers.",
+      "detail": "v1.1.1 (19 Dec 2026) adds Greater Accra (Ghana) area labels, satellite/terrain mosaics and Accra demo data; the Kotlin app also ships as 1.0.0, 1.0.1 and 1.1.0."
+    },
+    {
       "label": "Footorrent",
       "repo": "00xcyd/footorrent",
       "summary": "pause from the terminal (type `p` and Enter to park the workers between blocks) and Linux arm64 archives",
@@ -124,6 +154,20 @@
     }
   ],
   "now": [
+    {
+      "title": "txn-agent",
+      "repo": "00xcyd/txn-agent",
+      "status": "v0.4.5 package · MIT",
+      "text": "safety-first transaction layer for purchasing agents: search, rank, revalidate, deterministic policy gate, human approval and idempotent checkout, with an append-only audit log. The Python stdlib-only core runs a real tool-use loop; the FastAPI service adds per-tenant keys, fail-closed HTTP approvals and Stripe off-session PaymentIntents. 70 tests and a 12-case golden-set eval gate CI (trace-based scoring for both outcome and gate decision; the first run scored 9/12 and exposed two real defects, now fixed at 12/12). The SvelteKit 5 + TypeScript ops console serves at /ops and runs with seeded data as a static demo.",
+      "link": "https://00xcyd.github.io/txn-agent/",
+      "linkLabel": "live demo"
+    },
+    {
+      "title": "Signally",
+      "repo": "00xcyd/signally",
+      "status": "v1.1.1 · Kotlin",
+      "text": "offline Wi-Fi & cell survey for Android: 2D/3D/satellite/terrain maps, OUI vendor lookup, cell area labels, exports and a background log. v1.1.1 (19 Dec 2026) added Greater Accra (Ghana) area labels, satellite/terrain mosaics and Accra demo data. No INTERNET permission, no trackers."
+    },
     {
       "title": "getmocha.world",
       "repo": "00xcyd/getmocha",
@@ -143,20 +187,188 @@
   ],
   "stack": {
     "extra": [
-      { "group": "languages", "label": "Go", "logo": "go", "color": "00ADD8" },
-      { "group": "languages", "label": "C", "logo": "c", "color": "555555" },
-      { "group": "frameworks & runtime", "label": "React", "logo": "react", "color": "61DAFB", "text": "black" },
-      { "group": "frameworks & runtime", "label": "Next.js", "logo": "next.js", "color": "000000" },
-      { "group": "frameworks & runtime", "label": "Node.js", "logo": "node.js", "color": "339933" },
-      { "group": "frameworks & runtime", "label": "Ollama", "logo": "ollama", "color": "000000" },
-      { "group": "infrastructure & data", "label": "PostgreSQL", "logo": "postgresql", "color": "4169E1" },
-      { "group": "infrastructure & data", "label": "Hasura", "logo": "hasura", "color": "1571DA" },
-      { "group": "infrastructure & data", "label": "Docker", "logo": "docker", "color": "2496ED" },
-      { "group": "infrastructure & data", "label": "Kubernetes", "logo": "kubernetes", "color": "326CE5" },
-      { "group": "infrastructure & data", "label": "Terraform", "logo": "terraform", "color": "7B42BC" },
-      { "group": "infrastructure & data", "label": "AWS", "logo": "amazonwebservices", "color": "FF9900" },
-      { "group": "infrastructure & data", "label": "Vagrant", "logo": "vagrant", "color": "1563FF" },
-      { "group": "infrastructure & data", "label": "RF / LAN / WAN", "logo": "enable", "color": "1589F6" }
+      {
+        "group": "languages",
+        "label": "Go",
+        "logo": "go",
+        "color": "00ADD8"
+      },
+      {
+        "group": "languages",
+        "label": "C",
+        "logo": "c",
+        "color": "555555"
+      },
+      {
+        "group": "frameworks & runtime",
+        "label": "React",
+        "logo": "react",
+        "color": "61DAFB",
+        "text": "black"
+      },
+      {
+        "group": "frameworks & runtime",
+        "label": "Next.js",
+        "logo": "next.js",
+        "color": "000000"
+      },
+      {
+        "group": "frameworks & runtime",
+        "label": "Node.js",
+        "logo": "node.js",
+        "color": "339933"
+      },
+      {
+        "group": "frameworks & runtime",
+        "label": "Ollama",
+        "logo": "ollama",
+        "color": "000000"
+      },
+      {
+        "group": "infrastructure & data",
+        "label": "PostgreSQL",
+        "logo": "postgresql",
+        "color": "4169E1"
+      },
+      {
+        "group": "infrastructure & data",
+        "label": "Hasura",
+        "logo": "hasura",
+        "color": "1571DA"
+      },
+      {
+        "group": "infrastructure & data",
+        "label": "Docker",
+        "logo": "docker",
+        "color": "2496ED"
+      },
+      {
+        "group": "infrastructure & data",
+        "label": "Kubernetes",
+        "logo": "kubernetes",
+        "color": "326CE5"
+      },
+      {
+        "group": "infrastructure & data",
+        "label": "Terraform",
+        "logo": "terraform",
+        "color": "7B42BC"
+      },
+      {
+        "group": "infrastructure & data",
+        "label": "AWS",
+        "logo": "amazonwebservices",
+        "color": "FF9900"
+      },
+      {
+        "group": "infrastructure & data",
+        "label": "Vagrant",
+        "logo": "vagrant",
+        "color": "1563FF"
+      },
+      {
+        "group": "infrastructure & data",
+        "label": "RF / LAN / WAN",
+        "logo": "enable",
+        "color": "1589F6"
+      },
+      {
+        "group": "frameworks & runtime",
+        "label": "SvelteKit",
+        "logo": "svelte",
+        "color": "FF3E00"
+      },
+      {
+        "group": "frameworks & runtime",
+        "label": "FastAPI",
+        "logo": "fastapi",
+        "color": "009688"
+      },
+      {
+        "group": "infrastructure & data",
+        "label": "MySQL",
+        "logo": "mysql",
+        "color": "4479A1"
+      },
+      {
+        "group": "infrastructure & data",
+        "label": "MongoDB",
+        "logo": "mongodb",
+        "color": "47A248"
+      },
+      {
+        "group": "infrastructure & data",
+        "label": "Vercel",
+        "logo": "vercel",
+        "color": "000000"
+      },
+      {
+        "group": "infrastructure & data",
+        "label": "Stripe",
+        "logo": "stripe",
+        "color": "635BFF"
+      }
     ]
-  }
+  },
+  "about": "Full-stack product engineer in Accra, Ghana (UTC+0). I take products from zero to production and keep them running: TypeScript, React, Next.js and Node on the product side; Python, FastAPI and deterministic policy gates for agent systems. Engineering Lead for Rites to Rights (Keldork Global Innovations, Jan 2025–present) and founder of Nano Link Services (Mar 2023–present). Open to full-stack builds and scoped security review: [00xcyd.github.io/freelance/](https://00xcyd.github.io/freelance/).",
+  "experience": [
+    {
+      "role": "Engineering Lead — Rites to Rights",
+      "org": "Keldork Global Innovations",
+      "date": "Jan 2025 – Present",
+      "meta": "Grant-funded (Global Affairs Canada) · Accra, Ghana",
+      "points": [
+        "Own the product end to end: requirements with the programme team, consent and access rules modelled first, then the TypeScript/Next.js/Node web app and REST APIs over PostgreSQL, MySQL and MongoDB; Docker deployment and production on GCP.",
+        "Shipped the AI layer behind an SMS/USSD service usable from basic phones: intent handling, OWASP-aligned RBAC, audit logging, and PII/consent rules under the Ghana Data Protection Act and EU data protection regulations.",
+        "Run the post-launch loop: monitoring, incident response, backup and disaster recovery; built SQL analytics and Power BI dashboards over CommCare HQ field data for programme managers and donors."
+      ]
+    },
+    {
+      "role": "Founder & Full-Stack Developer",
+      "org": "Nano Link Services",
+      "date": "Mar 2023 – Present",
+      "meta": "Independent client work · Accra, Ghana",
+      "points": [
+        "Built and shipped full-stack web apps and CMS platforms for small businesses in Next.js, TypeScript, Node.js and Shadcn/UI: requirements, build, deployment and ongoing support.",
+        "Designed REST APIs and PostgreSQL/MySQL/MongoDB models for reporting and operations; set up OWASP-aligned RBAC, containerised with Docker and deployed on Vercel."
+      ]
+    },
+    {
+      "role": "Product & Data (contract)",
+      "org": "Opportunity International",
+      "date": "Jan 2026 – Sep 2026",
+      "meta": "Mastercard Foundation / CAPPLUS",
+      "points": [
+        "Designed a value-chain dashboard tracking field data for 300+ farmers on CommCare HQ.",
+        "Trained 200 staff and community members (aged 15–35) in digital tools and structured data collection."
+      ]
+    },
+    {
+      "role": "Independent Full-Stack Developer",
+      "org": "Freelance ecommerce for small businesses",
+      "date": "2019 – Mar 2023",
+      "meta": "Remote",
+      "points": [
+        "Delivered ecommerce websites for small businesses end to end: design, build, deployment and ongoing support."
+      ]
+    }
+  ],
+  "earlier": "Earlier: IT Technician, Electoral Commission of Ghana (2017–2018) · RF Technician, SWAP Telecoms (2016)",
+  "education": [
+    {
+      "degree": "MSc, Cybersecurity and Digital Forensics",
+      "school": "Kwame Nkrumah University of Science and Technology, Kumasi",
+      "date": "2025 – present (thesis stage, 2027)"
+    },
+    {
+      "degree": "BSc, Telecommunications Engineering",
+      "school": "Ghana Communication Technology University, Accra",
+      "date": "2013 – 2017"
+    },
+    {
+      "degree": "AWS AI Practitioner Challenge",
+      "school": "Udacity",
+      "date": "Apr 2026"
+    }
+  ]
 }

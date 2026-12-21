@@ -24,11 +24,14 @@ const PROJECTS = ['<!-- projects:start -->', '<!-- projects:end -->']
 const WRITING = ['<!-- writing:start -->', '<!-- writing:end -->']
 const ACTIVITY = ['<!-- activity:start -->', '<!-- activity:end -->']
 const STACK = ['<!-- stack:start -->', '<!-- stack:end -->']
+const ABOUT = ['<!-- about:start -->', '<!-- about:end -->']
+const EXPERIENCE = ['<!-- experience:start -->', '<!-- experience:end -->']
+const EDUCATION = ['<!-- education:start -->', '<!-- education:end -->']
 const NOW = ['<!-- now:start -->', '<!-- now:end -->']
 const UPSTREAM = ['<!-- upstream:start -->', '<!-- upstream:end -->']
 const SHIPPED = ['<!-- shipped:start -->', '<!-- shipped:end -->']
 const EXCLUDE = new Set([USER, `${USER}.github.io`])
-const PROJECT_LIMIT = 10
+const PROJECT_LIMIT = 11
 const WRITING_LIMIT = 4
 const ACTIVITY_LIMIT = 4
 const DISCOVER_DAYS = 180
@@ -350,13 +353,42 @@ function renderShipped(items) {
   const blocks = []
   for (const item of items) {
     const release = item.tag ? `released ${item.date} · [release notes](${item.releaseUrl})` : 'no release yet'
+    const demo = item.demo ? ` · [live demo](${item.demo})` : ''
     const write = item.writeup ? ` · [write-up](${item.writeup})` : ''
     blocks.push(
-      `**${item.label}${item.tag ? ` ${item.tag}` : ''}** — ${item.summary} · ${release} · [source](https://github.com/${item.repo})${write}`,
+      `**${item.label}${item.tag ? ` ${item.tag}` : ''}** — ${item.summary} · ${release} · [source](https://github.com/${item.repo})${demo}${write}`,
     )
     if (item.detail) blocks.push(item.detail)
   }
   return blocks.join('\n\n')
+}
+
+function renderAbout(text) {
+  return String(text || '').trim()
+}
+
+function renderExperience(items, earlier) {
+  const blocks = items.map(item => {
+    const head = [
+      `**${cell(item.role)}**`,
+      item.org ? ` — ${cell(item.org)}` : '',
+      item.date ? ` · ${cell(item.date)}` : '',
+      item.meta ? ` · ${cell(item.meta)}` : '',
+    ].join('')
+    const points = (item.points || []).map(point => `- ${cell(point)}`).join('\n')
+    return points ? `${head}\n\n${points}` : head
+  })
+  if (earlier) blocks.push(`<sub>${cell(earlier)}</sub>`)
+  return blocks.join('\n\n')
+}
+
+function renderEducation(items) {
+  return items
+    .map(item => {
+      const where = [item.school, item.date].filter(Boolean).map(cell).join(' · ')
+      return `- **${cell(item.degree)}**${where ? ` — ${where}` : ''}`
+    })
+    .join('\n')
 }
 
 async function resolveNow(items) {
@@ -474,6 +506,20 @@ async function main() {
       const shares = await languageShares(repos)
       const entries = buildStack({ repos, shares, extras: facts.stack?.extra || [] })
       return { body: renderStack(entries), log: `${entries.length} badges` }
+    })
+
+    await section('about', ABOUT, async () => {
+      return { body: renderAbout(facts.about), log: facts.about ? 'bio' : 'empty' }
+    })
+
+    await section('experience', EXPERIENCE, async () => {
+      const items = facts.experience || []
+      return { body: renderExperience(items, facts.earlier), log: `${items.length} roles` }
+    })
+
+    await section('education', EDUCATION, async () => {
+      const items = facts.education || []
+      return { body: renderEducation(items), log: `${items.length} entries` }
     })
 
     await section('now', NOW, async () => {
