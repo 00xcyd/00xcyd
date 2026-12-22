@@ -42,15 +42,15 @@
 <br>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/00xcyd/00xcyd/main/assets/github-stats.svg?v=7374251800" width="48%" alt="GitHub Stats" />
-  <img src="https://raw.githubusercontent.com/00xcyd/00xcyd/main/assets/streak.svg?v=d32e4281fe" width="48%" alt="Streak" />
+  <img src="https://raw.githubusercontent.com/00xcyd/00xcyd/main/assets/github-stats.svg?v=ed62cb0430" width="48%" alt="GitHub Stats" />
+  <img src="https://raw.githubusercontent.com/00xcyd/00xcyd/main/assets/streak.svg?v=9326f79a8f" width="48%" alt="Streak" />
 </p>
 <p align="center">
-  <img src="https://raw.githubusercontent.com/00xcyd/00xcyd/main/assets/contributions.svg?v=d5d985a43b" width="96%" alt="Contribution activity" />
+  <img src="https://raw.githubusercontent.com/00xcyd/00xcyd/main/assets/contributions.svg?v=0a825f4b71" width="96%" alt="Contribution activity" />
 </p>
 <p align="center">
-  <img src="https://raw.githubusercontent.com/00xcyd/00xcyd/main/assets/top-languages.svg?v=73a9a5cfa3" width="48%" alt="Top Languages" />
-  <img src="https://raw.githubusercontent.com/00xcyd/00xcyd/main/assets/repos.svg?v=e60063c8b1" width="48%" alt="Top repositories" />
+  <img src="https://raw.githubusercontent.com/00xcyd/00xcyd/main/assets/top-languages.svg?v=78149c4821" width="48%" alt="Top Languages" />
+  <img src="https://raw.githubusercontent.com/00xcyd/00xcyd/main/assets/repos.svg?v=4d7aa5b39b" width="48%" alt="Top repositories" />
 </p>
 
 <br>
@@ -110,7 +110,7 @@ Full-stack product engineer in Accra, Ghana (UTC+0). I take products from zero t
 - [BaaRai/ARTEX #799](https://github.com/BaaRai/ARTEX/issues/799) — [install] Rootless Podman: verify sandbox networking, cgroups and workspace ownership (follow-up to #742) · open
 - [BaaRai/ARTEX #798](https://github.com/BaaRai/ARTEX/pull/798) — sandbox: make the runner Docker socket configurable (rootless Podman, #742) · **merged**
 
-<sub>states read live from GitHub on 2026-12-21 · narrative last reviewed 2026-12-21.</sub>
+<sub>states read live from GitHub on 2026-12-22 · narrative last reviewed 2026-12-21.</sub>
 <!-- upstream:end -->
 
 <br>
@@ -132,7 +132,7 @@ Full-stack product engineer in Accra, Ghana (UTC+0). I take products from zero t
 | **[journal-starter](https://github.com/00xcyd/journal-starter)** | Learn to Cloud Phase 6 capstone: FastAPI journal on EKS with GitHub OIDC, External Secrets/IRSA, private RDS, HSTS, CloudTrail alarms, flow logs and CodeQL. | `Python` |  |
 | **[crosspost](https://github.com/00xcyd/crosspost)** | Local queue-based cross-poster for Bluesky, LinkedIn, X and Reddit: Markdown queue, launchd scheduling, independent delivery state. | `Node.js` |  |
 
-<sub>auto-synced from GitHub on 2026-12-21 — pinned and shipped projects first, then the newest pushes. Pins and descriptions live on GitHub; shipped links live in data/facts.json.</sub>
+<sub>auto-synced from GitHub on 2026-12-22 — pinned and shipped projects first, then the newest pushes. Pins and descriptions live on GitHub; shipped links live in data/facts.json.</sub>
 <!-- projects:end -->
 
 <br>
@@ -194,10 +194,10 @@ The full feed lives at **[00xcyd.github.io/blog](https://00xcyd.github.io/blog/)
 ## // recent
 
 <!-- activity:start -->
-- [opened pull request #5 in 00xcyd/txn-agent](https://github.com/00xcyd/txn-agent) · `2026-12-21`
+- [merged pull request #5 in 00xcyd/txn-agent](https://github.com/00xcyd/txn-agent) · `2026-12-21`
+- [pushed to 00xcyd/txn-agent](https://github.com/00xcyd/txn-agent/commit/46cf500825d3058fde00613b0ecd8b32bbc5711d) · `2026-12-21`
 - [commented on #358 in cisco-ai-defense/skill-scanner](https://github.com/cisco-ai-defense/skill-scanner/issues/358#issuecomment-7921993017) · `2026-12-21`
 - [closed issue #3 in 00xcyd/txn-agent](https://github.com/00xcyd/txn-agent/issues/3) · `2026-12-21`
-- [pushed to 00xcyd/txn-agent](https://github.com/00xcyd/txn-agent/commit/2137b55d54dc964cccfc71412afc42552faed0e6) · `2026-12-21`
 <!-- activity:end -->
 
 <br>
