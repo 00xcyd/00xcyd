@@ -42,15 +42,15 @@
 <br>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/00xcyd/00xcyd/main/assets/github-stats.svg?v=8beb03fbfd" width="48%" alt="GitHub Stats" />
-  <img src="https://raw.githubusercontent.com/00xcyd/00xcyd/main/assets/streak.svg?v=3ef88ad303" width="48%" alt="Streak" />
+  <img src="https://raw.githubusercontent.com/00xcyd/00xcyd/main/assets/github-stats.svg?v=cc7c1418a3" width="48%" alt="GitHub Stats" />
+  <img src="https://raw.githubusercontent.com/00xcyd/00xcyd/main/assets/streak.svg?v=0d16c3dd39" width="48%" alt="Streak" />
 </p>
 <p align="center">
-  <img src="https://raw.githubusercontent.com/00xcyd/00xcyd/main/assets/contributions.svg?v=7ac0214a05" width="96%" alt="Contribution activity" />
+  <img src="https://raw.githubusercontent.com/00xcyd/00xcyd/main/assets/contributions.svg?v=eea6642c2f" width="96%" alt="Contribution activity" />
 </p>
 <p align="center">
   <img src="https://raw.githubusercontent.com/00xcyd/00xcyd/main/assets/top-languages.svg?v=78149c4821" width="48%" alt="Top Languages" />
-  <img src="https://raw.githubusercontent.com/00xcyd/00xcyd/main/assets/repos.svg?v=4d7aa5b39b" width="48%" alt="Top repositories" />
+  <img src="https://raw.githubusercontent.com/00xcyd/00xcyd/main/assets/repos.svg?v=1077832035" width="48%" alt="Top repositories" />
 </p>
 
 <br>
@@ -101,6 +101,7 @@ Full-stack product engineer in Accra, Ghana (UTC+0). I take products from zero t
 
 **also opened upstream** · found by search in the last 180 days
 
+- [cisco-ai-defense/skill-scanner #397](https://github.com/cisco-ai-defense/skill-scanner/pull/397) — fix(yara): skip unicode steganography on confirmed inert images and fonts · open
 - [NVIDIA/garak #2481](https://github.com/NVIDIA/garak/issues/2481) — Encoding probes lose punctuation: morse() and nato() drop it from the payload · open
 - [HKUDS/DeepTutor #2663](https://github.com/HKUDS/DeepTutor/pull/2663) — fix: caller-authored confirm payloads bypass the generation waypoint cap · **merged**
 - [BaaRai/ARTEX #821](https://github.com/BaaRai/ARTEX/pull/821) — sandbox: enforce task and global block rules on egress · closed without merge
@@ -108,7 +109,6 @@ Full-stack product engineer in Accra, Ghana (UTC+0). I take products from zero t
 - [BaaRai/ARTEX #1072](https://github.com/BaaRai/ARTEX/pull/1072) — sandbox: enforce deny rules on egress (821-A) · **merged**
 - [kubernetes-sigs/kubespray #13806](https://github.com/kubernetes-sigs/kubespray/pull/13806) — etcd: drop empty SAN entries from the cert config · closed without merge
 - [BaaRai/ARTEX #799](https://github.com/BaaRai/ARTEX/issues/799) — [install] Rootless Podman: verify sandbox networking, cgroups and workspace ownership (follow-up to #742) · open
-- [BaaRai/ARTEX #798](https://github.com/BaaRai/ARTEX/pull/798) — sandbox: make the runner Docker socket configurable (rootless Podman, #742) · **merged**
 
 <sub>states read live from GitHub on 2026-12-22 · narrative last reviewed 2026-12-21.</sub>
 <!-- upstream:end -->
@@ -194,10 +194,10 @@ The full feed lives at **[00xcyd.github.io/blog](https://00xcyd.github.io/blog/)
 ## // recent
 
 <!-- activity:start -->
+- [opened pull request #397 in cisco-ai-defense/skill-scanner](https://github.com/cisco-ai-defense/skill-scanner) · `2026-12-22`
 - [pushed to 00xcyd/txn-agent](https://github.com/00xcyd/txn-agent/commit/d02d871c93d952483ee1fbdf4d92bd81a45d4e4d) · `2026-12-22`
 - [merged pull request #5 in 00xcyd/txn-agent](https://github.com/00xcyd/txn-agent) · `2026-12-21`
 - [pushed to 00xcyd/txn-agent](https://github.com/00xcyd/txn-agent/commit/46cf500825d3058fde00613b0ecd8b32bbc5711d) · `2026-12-21`
-- [commented on #358 in cisco-ai-defense/skill-scanner](https://github.com/cisco-ai-defense/skill-scanner/issues/358#issuecomment-7921993017) · `2026-12-21`
 <!-- activity:end -->
 
 <br>
