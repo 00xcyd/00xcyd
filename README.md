@@ -42,15 +42,15 @@
 <br>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/00xcyd/00xcyd/main/assets/github-stats.svg?v=dec64841e0" width="48%" alt="GitHub Stats" />
-  <img src="https://raw.githubusercontent.com/00xcyd/00xcyd/main/assets/streak.svg?v=9326f79a8f" width="48%" alt="Streak" />
+  <img src="https://raw.githubusercontent.com/00xcyd/00xcyd/main/assets/github-stats.svg?v=8beb03fbfd" width="48%" alt="GitHub Stats" />
+  <img src="https://raw.githubusercontent.com/00xcyd/00xcyd/main/assets/streak.svg?v=3ef88ad303" width="48%" alt="Streak" />
 </p>
 <p align="center">
-  <img src="https://raw.githubusercontent.com/00xcyd/00xcyd/main/assets/contributions.svg?v=0a825f4b71" width="96%" alt="Contribution activity" />
+  <img src="https://raw.githubusercontent.com/00xcyd/00xcyd/main/assets/contributions.svg?v=7ac0214a05" width="96%" alt="Contribution activity" />
 </p>
 <p align="center">
   <img src="https://raw.githubusercontent.com/00xcyd/00xcyd/main/assets/top-languages.svg?v=78149c4821" width="48%" alt="Top Languages" />
-  <img src="https://raw.githubusercontent.com/00xcyd/00xcyd/main/assets/repos.svg?v=1077832035" width="48%" alt="Top repositories" />
+  <img src="https://raw.githubusercontent.com/00xcyd/00xcyd/main/assets/repos.svg?v=4d7aa5b39b" width="48%" alt="Top repositories" />
 </p>
 
 <br>
@@ -140,7 +140,7 @@ Full-stack product engineer in Accra, Ghana (UTC+0). I take products from zero t
 ## // recently shipped
 
 <!-- shipped:start -->
-**txn-agent v0.4.4** — Safety-first transaction layer for purchasing agents: deterministic policy gate, human approvals, idempotent checkout, a FastAPI service with Stripe PaymentIntents and a SvelteKit 5 + TypeScript ops console · released 2026-10-06 · [release notes](https://github.com/00xcyd/txn-agent/releases/tag/v0.4.4) · [source](https://github.com/00xcyd/txn-agent) · [live demo](https://00xcyd.github.io/txn-agent/)
+**txn-agent v0.5.0** — Safety-first transaction layer for purchasing agents: deterministic policy gate, human approvals, idempotent checkout, a FastAPI service with Stripe PaymentIntents and a SvelteKit 5 + TypeScript ops console · released 2026-12-22 · [release notes](https://github.com/00xcyd/txn-agent/releases/tag/v0.5.0) · [source](https://github.com/00xcyd/txn-agent) · [live demo](https://00xcyd.github.io/txn-agent/)
 
 70 tests and a 12-case golden-set eval gate CI, scoring both the final tool outcome and the gate decision from the audit trace; the first run scored 9/12 and exposed two real defects (a model-built cart could check out past the user's budget, and the price-drift check was unreachable through the tool path), both fixed to 12/12. The SvelteKit 5 + TypeScript ops console serves at /ops or as a seeded static demo; the console redesign and live demo shipped on main through Dec 2026 (package version 0.4.5; latest GitHub release tag v0.4.4).
 
@@ -194,10 +194,10 @@ The full feed lives at **[00xcyd.github.io/blog](https://00xcyd.github.io/blog/)
 ## // recent
 
 <!-- activity:start -->
+- [pushed to 00xcyd/txn-agent](https://github.com/00xcyd/txn-agent/commit/d02d871c93d952483ee1fbdf4d92bd81a45d4e4d) · `2026-12-22`
 - [merged pull request #5 in 00xcyd/txn-agent](https://github.com/00xcyd/txn-agent) · `2026-12-21`
 - [pushed to 00xcyd/txn-agent](https://github.com/00xcyd/txn-agent/commit/46cf500825d3058fde00613b0ecd8b32bbc5711d) · `2026-12-21`
 - [commented on #358 in cisco-ai-defense/skill-scanner](https://github.com/cisco-ai-defense/skill-scanner/issues/358#issuecomment-7921993017) · `2026-12-21`
-- [closed issue #3 in 00xcyd/txn-agent](https://github.com/00xcyd/txn-agent/issues/3) · `2026-12-21`
 <!-- activity:end -->
 
 <br>
