@@ -195,9 +195,9 @@ The full feed lives at **[00xcyd.github.io/blog](https://00xcyd.github.io/blog/)
 
 <!-- activity:start -->
 - [opened pull request #397 in cisco-ai-defense/skill-scanner](https://github.com/cisco-ai-defense/skill-scanner) · `2026-12-22`
+- [created branch fix/358-inert-binary-unicode-steganography in 00xcyd/skill-scanner](https://github.com/00xcyd/skill-scanner) · `2026-12-22`
 - [pushed to 00xcyd/txn-agent](https://github.com/00xcyd/txn-agent/commit/d02d871c93d952483ee1fbdf4d92bd81a45d4e4d) · `2026-12-22`
 - [merged pull request #5 in 00xcyd/txn-agent](https://github.com/00xcyd/txn-agent) · `2026-12-21`
-- [pushed to 00xcyd/txn-agent](https://github.com/00xcyd/txn-agent/commit/46cf500825d3058fde00613b0ecd8b32bbc5711d) · `2026-12-21`
 <!-- activity:end -->
 
 <br>
