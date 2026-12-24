@@ -42,15 +42,15 @@
 <br>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/00xcyd/00xcyd/main/assets/github-stats.svg?v=0aaf9c8c1e" width="48%" alt="GitHub Stats" />
-  <img src="https://raw.githubusercontent.com/00xcyd/00xcyd/main/assets/streak.svg?v=8063d291e3" width="48%" alt="Streak" />
+  <img src="https://raw.githubusercontent.com/00xcyd/00xcyd/main/assets/github-stats.svg?v=0b87fa8f1b" width="48%" alt="GitHub Stats" />
+  <img src="https://raw.githubusercontent.com/00xcyd/00xcyd/main/assets/streak.svg?v=a185955825" width="48%" alt="Streak" />
 </p>
 <p align="center">
-  <img src="https://raw.githubusercontent.com/00xcyd/00xcyd/main/assets/contributions.svg?v=9771f709f6" width="96%" alt="Contribution activity" />
+  <img src="https://raw.githubusercontent.com/00xcyd/00xcyd/main/assets/contributions.svg?v=6687c92fcf" width="96%" alt="Contribution activity" />
 </p>
 <p align="center">
-  <img src="https://raw.githubusercontent.com/00xcyd/00xcyd/main/assets/top-languages.svg?v=cbcae8f8ea" width="48%" alt="Top Languages" />
-  <img src="https://raw.githubusercontent.com/00xcyd/00xcyd/main/assets/repos.svg?v=74e43fc995" width="48%" alt="Top repositories" />
+  <img src="https://raw.githubusercontent.com/00xcyd/00xcyd/main/assets/top-languages.svg?v=ee569d7435" width="48%" alt="Top Languages" />
+  <img src="https://raw.githubusercontent.com/00xcyd/00xcyd/main/assets/repos.svg?v=a0deb9163b" width="48%" alt="Top repositories" />
 </p>
 
 <br>
@@ -110,7 +110,7 @@ Full-stack product engineer in Accra, Ghana (UTC+0). I take products from zero t
 - [kubernetes-sigs/kubespray #13806](https://github.com/kubernetes-sigs/kubespray/pull/13806) — etcd: drop empty SAN entries from the cert config · closed without merge
 - [BaaRai/ARTEX #799](https://github.com/BaaRai/ARTEX/issues/799) — [install] Rootless Podman: verify sandbox networking, cgroups and workspace ownership (follow-up to #742) · open
 
-<sub>states read live from GitHub on 2026-12-23 · narrative last reviewed 2026-12-21.</sub>
+<sub>states read live from GitHub on 2026-12-24 · narrative last reviewed 2026-12-21.</sub>
 <!-- upstream:end -->
 
 <br>
@@ -132,7 +132,7 @@ Full-stack product engineer in Accra, Ghana (UTC+0). I take products from zero t
 | **[journal-starter](https://github.com/00xcyd/journal-starter)** | Learn to Cloud Phase 6 capstone: FastAPI journal on EKS with GitHub OIDC, External Secrets/IRSA, private RDS, HSTS, CloudTrail alarms, flow logs and CodeQL. | `Python` |  |
 | **[crosspost](https://github.com/00xcyd/crosspost)** | Local queue-based cross-poster for Bluesky, LinkedIn, X and Reddit: Markdown queue, launchd scheduling, independent delivery state. | `Node.js` |  |
 
-<sub>auto-synced from GitHub on 2026-12-23 — pinned and shipped projects first, then the newest pushes. Pins and descriptions live on GitHub; shipped links live in data/facts.json.</sub>
+<sub>auto-synced from GitHub on 2026-12-24 — pinned and shipped projects first, then the newest pushes. Pins and descriptions live on GitHub; shipped links live in data/facts.json.</sub>
 <!-- projects:end -->
 
 <br>
