@@ -42,7 +42,7 @@
 <br>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/00xcyd/00xcyd/main/assets/github-stats.svg?v=db52df5c32" width="48%" alt="GitHub Stats" />
+  <img src="https://raw.githubusercontent.com/00xcyd/00xcyd/main/assets/github-stats.svg?v=e664e7e291" width="48%" alt="GitHub Stats" />
   <img src="https://raw.githubusercontent.com/00xcyd/00xcyd/main/assets/streak.svg?v=25a25fa696" width="48%" alt="Streak" />
 </p>
 <p align="center">
