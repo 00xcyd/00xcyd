@@ -42,11 +42,11 @@
 <br>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/00xcyd/00xcyd/main/assets/github-stats.svg?v=950793b3e3" width="48%" alt="GitHub Stats" />
-  <img src="https://raw.githubusercontent.com/00xcyd/00xcyd/main/assets/streak.svg?v=52d6404735" width="48%" alt="Streak" />
+  <img src="https://raw.githubusercontent.com/00xcyd/00xcyd/main/assets/github-stats.svg?v=bb1985f681" width="48%" alt="GitHub Stats" />
+  <img src="https://raw.githubusercontent.com/00xcyd/00xcyd/main/assets/streak.svg?v=0388f2e9ff" width="48%" alt="Streak" />
 </p>
 <p align="center">
-  <img src="https://raw.githubusercontent.com/00xcyd/00xcyd/main/assets/contributions.svg?v=e4c22e9716" width="96%" alt="Contribution activity" />
+  <img src="https://raw.githubusercontent.com/00xcyd/00xcyd/main/assets/contributions.svg?v=3505e60d5a" width="96%" alt="Contribution activity" />
 </p>
 <p align="center">
   <img src="https://raw.githubusercontent.com/00xcyd/00xcyd/main/assets/top-languages.svg?v=49b9bdb36c" width="48%" alt="Top Languages" />
@@ -101,7 +101,7 @@ Full-stack product engineer in Accra, Ghana (UTC+0). I take products from zero t
 
 **also opened upstream** · found by search in the last 180 days
 
-- [cisco-ai-defense/skill-scanner #397](https://github.com/cisco-ai-defense/skill-scanner/pull/397) — fix(yara): skip unicode steganography on confirmed inert images and fonts · open
+- [cisco-ai-defense/skill-scanner #397](https://github.com/cisco-ai-defense/skill-scanner/pull/397) — fix(yara): skip unicode steganography on confirmed inert images and fonts · closed without merge
 - [NVIDIA/garak #2481](https://github.com/NVIDIA/garak/issues/2481) — Encoding probes lose punctuation: morse() and nato() drop it from the payload · open
 - [HKUDS/DeepTutor #2663](https://github.com/HKUDS/DeepTutor/pull/2663) — fix: caller-authored confirm payloads bypass the generation waypoint cap · **merged**
 - [BaaRai/ARTEX #821](https://github.com/BaaRai/ARTEX/pull/821) — sandbox: enforce task and global block rules on egress · closed without merge
