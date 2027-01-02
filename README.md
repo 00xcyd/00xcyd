@@ -42,7 +42,7 @@
 <br>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/00xcyd/00xcyd/main/assets/github-stats.svg?v=bb1985f681" width="48%" alt="GitHub Stats" />
+  <img src="https://raw.githubusercontent.com/00xcyd/00xcyd/main/assets/github-stats.svg?v=e219bdc265" width="48%" alt="GitHub Stats" />
   <img src="https://raw.githubusercontent.com/00xcyd/00xcyd/main/assets/streak.svg?v=0388f2e9ff" width="48%" alt="Streak" />
 </p>
 <p align="center">
@@ -194,10 +194,10 @@ The full feed lives at **[00xcyd.github.io/blog](https://00xcyd.github.io/blog/)
 ## // recent
 
 <!-- activity:start -->
+- [commented on #5798 in trufflesecurity/trufflehog](https://github.com/trufflesecurity/trufflehog/issues/5798#issuecomment-8307136936) · `2027-01-02`
+- [commented on #720 in majd/ipatool](https://github.com/majd/ipatool/issues/720#issuecomment-8305136502) · `2027-01-02`
+- [commented on #5798 in trufflesecurity/trufflehog](https://github.com/trufflesecurity/trufflehog/issues/5798#issuecomment-8305136056) · `2027-01-02`
 - [opened pull request #397 in cisco-ai-defense/skill-scanner](https://github.com/cisco-ai-defense/skill-scanner) · `2026-12-22`
-- [created branch fix/358-inert-binary-unicode-steganography in 00xcyd/skill-scanner](https://github.com/00xcyd/skill-scanner) · `2026-12-22`
-- [pushed to 00xcyd/txn-agent](https://github.com/00xcyd/txn-agent/commit/d02d871c93d952483ee1fbdf4d92bd81a45d4e4d) · `2026-12-22`
-- [merged pull request #5 in 00xcyd/txn-agent](https://github.com/00xcyd/txn-agent) · `2026-12-21`
 <!-- activity:end -->
 
 <br>
